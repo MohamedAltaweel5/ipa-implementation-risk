@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Simulation-validated process redesign with Intelligent Process Automation"
+authors:
+  - family-names: AbdAlnabi
+    given-names: Mohamed Mostafa
+    affiliation: "Software Engineering Department, Faculty of Computer Science and Artificial Intelligence, Helwan University"
+  - family-names: Abdel Gaber
+    given-names: Sayed
+    affiliation: "Faculty of Computer Science and Artificial Intelligence, Helwan University"
+license: MIT
+version: 1.0.0
+date-released: 2026-11-08
