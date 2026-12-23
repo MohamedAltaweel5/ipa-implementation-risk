@@ -1,0 +1,46 @@
+# Dependency register for the execution net.
+#
+# Grades
+#   S  structural: needed to represent a case at all
+#   R  rule: taken from config/clinical_rules.yaml; the reading of the guideline is the
+#      researcher's and has not been reviewed by a clinician
+#   O  observed regularity: frequent order in the log, no causal claim
+#   H  gating hypothesis: ASSUMES the successor waited for the predecessor
+#
+# An arc is applied to a patient only if the recorded order agrees with it. If it does
+# not, the arc is dropped for that patient and the exception is counted as inherited.
+version: 1
+arcs:
+  - {before: "ER Registration",  after: "ER Triage",        grade: S, scenario: [S0, S1]}
+  - {before: "ER Registration",  after: "ER Sepsis Triage", grade: S, scenario: [S0, S1], role: fallback}
+  - {before: "ER Triage",        after: "ER Sepsis Triage", grade: O, scenario: [S0, S1]}
+  - {before: "ER Registration",  after: "LacticAcid",       grade: S, scenario: [S0, S1], role: fallback}
+  - {before: "ER Triage",        after: "LacticAcid",       grade: O, scenario: [S0, S1], role: fallback}
+  - {before: "ER Sepsis Triage", after: "LacticAcid",       grade: O, scenario: [S0, S1]}
+  - {before: "ER Registration",  after: "IV Liquid",        grade: S, scenario: [S0, S1], role: fallback}
+  - {before: "ER Triage",        after: "IV Liquid",        grade: R, scenario: [S0, S1], rule: triage_before_treatment}
+  - {before: "ER Sepsis Triage", after: "IV Liquid",        grade: O, scenario: [S0, S1]}
+  - {before: "ER Triage",        after: "IV Antibiotics",   grade: R, scenario: [S0, S1], rule: triage_before_treatment}
+  - {before: "ER Sepsis Triage", after: "IV Antibiotics",   grade: R, scenario: [S0, S1], rule: screening_before_antibiotics}
+  - before: "LacticAcid"
+    after: "IV Antibiotics"
+    grade: H
+    scenario: [S1]
+    note: >
+      Never reported as a finding. S1 only. Applied when lactate is strictly earlier
+      than antibiotics. See runs/*/dependency_checks.json for the evidence for and against.
+# `fallback` arcs are used only when no later predecessor was recorded before the event.
+repeats: "occurrence k depends on occurrence k-1 of the same activity (grade S)"
+co_recording:
+  # Structure variant M2. 57% of recorded fluid/antibiotic pairs lie within one minute,
+  # which suggests one bedside action entered twice. M2 represents such a pair as one
+  # hidden "treatment start" followed by two records. M1 ignores the coupling.
+  variant: M2
+  grade: O
+  max_gap_minutes: "config/redesign_conditions.yaml, numbers.together_minutes"
+laboratory_before_triage:
+  # Structure variant M3 = M2 plus one route: when lactate is recorded before sepsis
+  # triage, the order is kept by an arc L -> S. It carries no timing claim. Candidates
+  # that move or remove lactate drop it and leave sepsis triage where it was recorded.
+  variant: M3
+  grade: O

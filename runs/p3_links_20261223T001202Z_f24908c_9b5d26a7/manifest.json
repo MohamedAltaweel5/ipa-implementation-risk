@@ -1,0 +1,142 @@
+{
+ "experiment": "p3_links",
+ "config": {
+  "artifact": "runs/p2_candidates_20261222T235437Z_d2271ac_096179c3/candidates.json",
+  "artifact_sha256": "832df756f8483239540b3d71edb84119439037df5d1692c8a68e10d76921ab5d",
+  "numbers": {
+   "min_donors": 30,
+   "small_group": 30,
+   "together_minutes": 5,
+   "usual_share": 0.5
+  },
+  "replications": {
+   "TP0": 1,
+   "TP1": 200,
+   "TP2": 10
+  },
+  "bootstrap": 2000,
+  "candidates": [
+   {
+    "candidate_id": "parallelism[ER Sepsis Triage -> IV Liquid]",
+    "candidate_name": "parallelism[ER Sepsis Triage -> IV Liquid]",
+    "operator": "release_dependency",
+    "first": "ER Sepsis Triage",
+    "target": "IV Liquid",
+    "attribute": null,
+    "status": "CONDITIONAL",
+    "evaluation_class": "ELIGIBLE",
+    "conditions": [
+     "IV Liquid waits for ER Sepsis Triage (assumed in S1)",
+     "uniform_target: Every patient is measured against the same target. Who belongs to the guideline population is not recorded."
+    ],
+    "structures": [
+     "S0",
+     "S1"
+    ],
+    "artifact_sha256": "832df756f8483239540b3d71edb84119439037df5d1692c8a68e10d76921ab5d",
+    "min_gap_minutes": 5
+   },
+   {
+    "candidate_id": "parallelism[IV Antibiotics -> IV Liquid]",
+    "candidate_name": "parallelism[IV Antibiotics -> IV Liquid]",
+    "operator": "release_dependency",
+    "first": "IV Antibiotics",
+    "target": "IV Liquid",
+    "attribute": null,
+    "status": "CONDITIONAL",
+    "evaluation_class": "ELIGIBLE",
+    "conditions": [
+     "IV Liquid waits for IV Antibiotics (assumed in S1)",
+     "uniform_target: Every patient is measured against the same target. Who belongs to the guideline population is not recorded."
+    ],
+    "structures": [
+     "S0",
+     "S1"
+    ],
+    "artifact_sha256": "832df756f8483239540b3d71edb84119439037df5d1692c8a68e10d76921ab5d",
+    "min_gap_minutes": 5
+   },
+   {
+    "candidate_id": "parallelism[IV Liquid -> IV Antibiotics]",
+    "candidate_name": "parallelism[IV Liquid -> IV Antibiotics]",
+    "operator": "release_dependency",
+    "first": "IV Liquid",
+    "target": "IV Antibiotics",
+    "attribute": null,
+    "status": "CONDITIONAL",
+    "evaluation_class": "ELIGIBLE",
+    "conditions": [
+     "IV Antibiotics waits for IV Liquid (assumed in S1)",
+     "uniform_target: Every patient is measured against the same target. Who belongs to the guideline population is not recorded."
+    ],
+    "structures": [
+     "S0",
+     "S1"
+    ],
+    "artifact_sha256": "832df756f8483239540b3d71edb84119439037df5d1692c8a68e10d76921ab5d",
+    "min_gap_minutes": 5
+   },
+   {
+    "candidate_id": "parallelism[LacticAcid -> IV Antibiotics]",
+    "candidate_name": "C2",
+    "operator": "release_dependency",
+    "first": "LacticAcid",
+    "target": "IV Antibiotics",
+    "attribute": null,
+    "status": "CONDITIONAL",
+    "evaluation_class": "ELIGIBLE",
+    "conditions": [
+     "IV Antibiotics waits for LacticAcid (assumed in S1)",
+     "uniform_target: Every patient is measured against the same target. Who belongs to the guideline population is not recorded."
+    ],
+    "structures": [
+     "S0",
+     "S1"
+    ],
+    "artifact_sha256": "832df756f8483239540b3d71edb84119439037df5d1692c8a68e10d76921ab5d",
+    "min_gap_minutes": 5
+   },
+   {
+    "candidate_id": "parallelism[LacticAcid -> IV Liquid]",
+    "candidate_name": "parallelism[LacticAcid -> IV Liquid]",
+    "operator": "release_dependency",
+    "first": "LacticAcid",
+    "target": "IV Liquid",
+    "attribute": null,
+    "status": "CONDITIONAL",
+    "evaluation_class": "ELIGIBLE",
+    "conditions": [
+     "IV Liquid waits for LacticAcid (assumed in S1)",
+     "uniform_target: Every patient is measured against the same target. Who belongs to the guideline population is not recorded."
+    ],
+    "structures": [
+     "S0",
+     "S1"
+    ],
+    "artifact_sha256": "832df756f8483239540b3d71edb84119439037df5d1692c8a68e10d76921ab5d",
+    "min_gap_minutes": 5
+   }
+  ]
+ },
+ "commit": "f24908c426412d2d153b882c954fd9dfa3a2b221",
+ "clean_tree": false,
+ "uncommitted": [
+  "D runs/p2_candidates_20261222T231754Z_a3cdb3f_096179c3/candidates.json"
+ ],
+ "command": "experiments/p3_links.py runs/p2_candidates_20261222T235437Z_d2271ac_096179c3/candidates.json",
+ "started_utc": "2026-12-23T00:12:02.731878+00:00",
+ "log_sha256": "b501d2063678b9471e3cb1be04d961f924ae5be6ecc8154701bb57a24c7ae0ab",
+ "config_sha256": {
+  "clinical_rules.yaml": "48f117f02ea1422570c410216b64c9fda8cd22c676e442abcb97e7b99df78b41",
+  "dependencies.yaml": "b7c08923b73f1da951eeecc3da762a5d9b6f88fdaf1421540843f02704c4ffc2",
+  "goals.yaml": "01a3e6e7f3344eb91094e720474f00465ea74a02a58a0928372fb408c37e7578",
+  "redesign_conditions.yaml": "2b5a2f1343418120feffffe0daea8d8f758c10c024006debba035a8ee7c3fbd4",
+  "ssc_benchmark.yaml": "67253f733b6273a0c1514bbca94519dd2978625765c1f7ba97c8e9c305d1eed9"
+ },
+ "versions": {
+  "python": "3.9.23",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1"
+ }
+}

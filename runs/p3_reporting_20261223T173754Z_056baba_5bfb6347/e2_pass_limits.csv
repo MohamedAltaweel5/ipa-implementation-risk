@@ -1,0 +1,25 @@
+structure,control,lowest_folds,pass_at_80,pass_at_85,pass_at_90,pass_at_95
+no assumed wait,abx_plus_30min,0,False,False,False,False
+no assumed wait,lags_shuffled,0,False,False,False,False
+no assumed wait,model,44,True,True,False,False
+no assumed wait,order_reversed_in_half,0,False,False,False,False
+parallelism[ER Sepsis Triage -> IV Liquid],abx_plus_30min,0,False,False,False,False
+parallelism[ER Sepsis Triage -> IV Liquid],lags_shuffled,0,False,False,False,False
+parallelism[ER Sepsis Triage -> IV Liquid],model,42,True,False,False,False
+parallelism[ER Sepsis Triage -> IV Liquid],order_reversed_in_half,0,False,False,False,False
+parallelism[IV Antibiotics -> IV Liquid],abx_plus_30min,0,False,False,False,False
+parallelism[IV Antibiotics -> IV Liquid],lags_shuffled,0,False,False,False,False
+parallelism[IV Antibiotics -> IV Liquid],model,43,True,True,False,False
+parallelism[IV Antibiotics -> IV Liquid],order_reversed_in_half,0,False,False,False,False
+parallelism[IV Liquid -> IV Antibiotics],abx_plus_30min,0,False,False,False,False
+parallelism[IV Liquid -> IV Antibiotics],lags_shuffled,0,False,False,False,False
+parallelism[IV Liquid -> IV Antibiotics],model,22,False,False,False,False
+parallelism[IV Liquid -> IV Antibiotics],order_reversed_in_half,0,False,False,False,False
+parallelism[LacticAcid -> IV Antibiotics],abx_plus_30min,0,False,False,False,False
+parallelism[LacticAcid -> IV Antibiotics],lags_shuffled,0,False,False,False,False
+parallelism[LacticAcid -> IV Antibiotics],model,47,True,True,True,False
+parallelism[LacticAcid -> IV Antibiotics],order_reversed_in_half,0,False,False,False,False
+parallelism[LacticAcid -> IV Liquid],abx_plus_30min,2,False,False,False,False
+parallelism[LacticAcid -> IV Liquid],lags_shuffled,0,False,False,False,False
+parallelism[LacticAcid -> IV Liquid],model,48,True,True,True,True
+parallelism[LacticAcid -> IV Liquid],order_reversed_in_half,0,False,False,False,False

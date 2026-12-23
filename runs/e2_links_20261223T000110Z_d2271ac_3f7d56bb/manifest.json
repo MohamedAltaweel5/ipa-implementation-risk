@@ -1,0 +1,79 @@
+{
+ "experiment": "e2_links",
+ "config": {
+  "folds": 5,
+  "repeats": 10,
+  "replications": 20,
+  "noise_draws": 200,
+  "variant": "M3",
+  "controls": [
+   "abx_plus_30min",
+   "order_reversed_in_half",
+   "lags_shuffled"
+  ],
+  "structures": [
+   [
+    "no assumed wait",
+    null,
+    null,
+    "S0",
+    0
+   ],
+   [
+    "parallelism[ER Sepsis Triage -> IV Liquid]",
+    "ER Sepsis Triage",
+    "IV Liquid",
+    "S1",
+    5
+   ],
+   [
+    "parallelism[IV Antibiotics -> IV Liquid]",
+    "IV Antibiotics",
+    "IV Liquid",
+    "S1",
+    5
+   ],
+   [
+    "parallelism[IV Liquid -> IV Antibiotics]",
+    "IV Liquid",
+    "IV Antibiotics",
+    "S1",
+    5
+   ],
+   [
+    "parallelism[LacticAcid -> IV Antibiotics]",
+    "LacticAcid",
+    "IV Antibiotics",
+    "S1",
+    5
+   ],
+   [
+    "parallelism[LacticAcid -> IV Liquid]",
+    "LacticAcid",
+    "IV Liquid",
+    "S1",
+    5
+   ]
+  ],
+  "artifact": "runs/p2_candidates_20261222T235437Z_d2271ac_096179c3/candidates.json"
+ },
+ "commit": "d2271aca5708ee1af68481f204abfcc2f685032f",
+ "clean_tree": true,
+ "uncommitted": [],
+ "command": "experiments/e2_links.py runs/p2_candidates_20261222T235437Z_d2271ac_096179c3/candidates.json",
+ "started_utc": "2026-12-23T00:01:10.919614+00:00",
+ "log_sha256": "b501d2063678b9471e3cb1be04d961f924ae5be6ecc8154701bb57a24c7ae0ab",
+ "config_sha256": {
+  "clinical_rules.yaml": "48f117f02ea1422570c410216b64c9fda8cd22c676e442abcb97e7b99df78b41",
+  "dependencies.yaml": "b7c08923b73f1da951eeecc3da762a5d9b6f88fdaf1421540843f02704c4ffc2",
+  "goals.yaml": "01a3e6e7f3344eb91094e720474f00465ea74a02a58a0928372fb408c37e7578",
+  "redesign_conditions.yaml": "2b5a2f1343418120feffffe0daea8d8f758c10c024006debba035a8ee7c3fbd4",
+  "ssc_benchmark.yaml": "67253f733b6273a0c1514bbca94519dd2978625765c1f7ba97c8e9c305d1eed9"
+ },
+ "versions": {
+  "python": "3.9.23",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1"
+ }
+}

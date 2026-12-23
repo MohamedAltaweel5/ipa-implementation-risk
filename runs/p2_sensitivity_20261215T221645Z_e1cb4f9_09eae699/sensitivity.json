@@ -1,0 +1,240 @@
+{
+ "as committed": {
+  "generated": 116,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 51,
+   "REJECTED": 64
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "S1 deleted": {
+  "generated": 116,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 0,
+   "UNKNOWN": 52,
+   "REJECTED": 64
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, UNKNOWN",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "G14 does not cover lactate": {
+  "generated": 116,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 2,
+   "UNKNOWN": 50,
+   "REJECTED": 64
+  },
+  "C1": "generated, CONDITIONAL",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "G14 covers lactate": {
+  "generated": 116,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 51,
+   "REJECTED": 64
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "same kind of scenario declared for fluids -> antibiotics as well": {
+  "generated": 116,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 3,
+   "UNKNOWN": 49,
+   "REJECTED": 64
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "CONDITIONAL"
+ },
+ "scenario declared for fluids -> antibiotics instead": {
+  "generated": 116,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 2,
+   "UNKNOWN": 50,
+   "REJECTED": 64
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, UNKNOWN",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "CONDITIONAL"
+ },
+ "minimum group 1": {
+  "generated": 196,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 95,
+   "REJECTED": 100
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "minimum group 7": {
+  "generated": 170,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 79,
+   "REJECTED": 90
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "minimum group 8": {
+  "generated": 167,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 78,
+   "REJECTED": 88
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "minimum group 10": {
+  "generated": 156,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 73,
+   "REJECTED": 82
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "minimum group 50": {
+  "generated": 89,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 38,
+   "REJECTED": 50
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "minimum group 100": {
+  "generated": 52,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 23,
+   "REJECTED": 28
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "majority 0.6": {
+  "generated": 116,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 51,
+   "REJECTED": 64
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "majority 0.7": {
+  "generated": 103,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 39,
+   "REJECTED": 63
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "majority 0.8": {
+  "generated": 103,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 1,
+   "UNKNOWN": 39,
+   "REJECTED": 63
+  },
+  "C1": "generated, UNKNOWN",
+  "C2": "generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "majority 0.85": {
+  "generated": 89,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 0,
+   "UNKNOWN": 27,
+   "REJECTED": 62
+  },
+  "C1": "NOT generated, UNKNOWN",
+  "C2": "NOT generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "NOT generated, REJECTED",
+  "parallelism fluids -> antibiotics": "UNKNOWN"
+ },
+ "majority 0.9": {
+  "generated": 75,
+  "by_status": {
+   "ACCEPTED": 0,
+   "CONDITIONAL": 0,
+   "UNKNOWN": 14,
+   "REJECTED": 61
+  },
+  "C1": "NOT generated, UNKNOWN",
+  "C2": "NOT generated, CONDITIONAL",
+  "C3": "NOT generated, UNKNOWN",
+  "C4": "NOT generated, REJECTED",
+  "parallelism fluids -> antibiotics": null
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "affected": 649,
+ "anchor_before_lactate": {
+  "ER Registration (fallback: every transition)": 35,
+  "ER Sepsis Triage": 420,
+  "IV Liquid": 109,
+  "ER Triage": 83,
+  "none (first event)": 2
+ },
+ "pool_sizes": {
+  "IV Liquid": 498,
+  "LacticAcid": 229,
+  "ER Sepsis Triage": 83,
+  "ER Triage": 1
+ },
+ "fallback_pool": 811,
+ "expected_patients_with_antibiotics_before_sepsis_triage": 70.8313723451141,
+ "patients_where_this_can_happen": 83
+}

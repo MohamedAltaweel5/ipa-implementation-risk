@@ -11,9 +11,20 @@ pathway:
 - **Phase I** — process discovery (Inductive Miner, PM4Py) and delay localisation;
 - **Phase II** — deviation detection against the Surviving Sepsis Campaign 2021 guideline, candidate
   generation from the Reijers & Limam Mansar redesign heuristics, rule filtering and goal-based scoring;
-- **Phase III** — a fidelity-gated discrete-event simulation of the candidates.
+- **Phase III** — a patient-level, resource-independent, event-driven structural simulation of the
+  available changes, with and without the assumption that one step waited for another.
 
-All Phase III outputs are model-predicted, not empirically confirmed.
+All Phase III outputs are modelled timing changes, not empirically confirmed. No clinician reviewed
+the rules, the benchmark mapping or the candidates.
+
+## Two versions of the analysis
+
+| | Code | Results |
+| --- | --- | --- |
+| **Current** | `src/phase2_diagnosis/` (`pipeline.py`), `src/phase3_des/`, `experiments/`, `config/redesign_conditions.yaml` | `runs/` |
+| Version 1.0.0 (superseded) | `run_pipeline.py`, `src/phase3_simulation/` | `outputs/` |
+
+The outputs of version 1.0.0 differ from the current results and are kept for comparison only.
 
 ## Event log
 
@@ -24,7 +35,29 @@ https://doi.org/10.4121/uuid:915d2bfb-7e84-49ad-a286-dc35f063a460
 
 Download it, decompress it if needed, and place it at `data/Sepsis_Cases_-_Event_Log.xes`.
 
-## Reproducing the results
+## Reproducing the current analysis
+
+Python 3.9.23 is required.
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pytest tests                                   # tests that need the event log skip without it
+cd experiments
+python p2_generate.py                          # Phase II: writes runs/p2_candidates_*/candidates.json
+python p3_links.py ../runs/<p2_candidates run>/candidates.json    # every available change
+python p3_swaps.py ../runs/<p2_candidates run>/candidates.json    # reversed orders
+python e2_links.py ../runs/<p2_candidates run>/candidates.json    # held-out fidelity
+python e7_links.py ../runs/<p2_candidates run>/candidates.json    # synthetic stress tests
+```
+
+Each run writes a new folder in `runs/` with a manifest: command, commit, configuration checksums,
+event-log checksum and library versions. Commits named in the stored manifests belong to the
+development repository. Comments in some configuration files were edited for publication, so those
+file checksums differ from the stored ones; the values are the same. Tables with one row per patient
+are not included; the scripts rebuild them from the event log.
+
+## Reproducing version 1.0.0
 
 Python 3.9.23 is required.
 
@@ -38,11 +71,11 @@ python run_pipeline.py      # writes outputs/results.json, outputs/figures/, out
 A full run takes under a minute. All stochastic steps use fixed seeds (fidelity splits
 1, 7, 13, 42, 99, 123, 777, 2024; candidate replications 500–519), so the run is deterministic.
 
-## Where the article's numbers come from
+## Where the numbers of version 1.0.0 come from
 
-Every reported value is read from `outputs/results.json`; none is entered by hand.
+Every value of that version is read from `outputs/results.json`; none is entered by hand.
 
-| Article | `results.json` key |
+| Version 1.0.0 | `results.json` key |
 | --- | --- |
 | Tables 2–3, baseline compliance | `prep` |
 | Table 4, Figure 2 (discovered model) | `phase1.discovery` |

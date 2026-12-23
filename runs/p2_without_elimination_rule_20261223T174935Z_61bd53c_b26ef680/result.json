@@ -1,0 +1,32 @@
+{
+ "with_rule": {
+  "ACCEPTED": 0,
+  "CONDITIONAL": 9,
+  "UNKNOWN": 1,
+  "REJECTED": 20
+ },
+ "without_rule": {
+  "ACCEPTED": 0,
+  "CONDITIONAL": 13,
+  "UNKNOWN": 1,
+  "REJECTED": 16
+ },
+ "changed": {
+  "task_elimination[IV Antibiotics -> IV Liquid]": [
+   "REJECTED",
+   "CONDITIONAL"
+  ],
+  "task_elimination[IV Liquid -> IV Antibiotics]": [
+   "REJECTED",
+   "CONDITIONAL"
+  ],
+  "task_elimination[LacticAcid -> IV Antibiotics]": [
+   "REJECTED",
+   "CONDITIONAL"
+  ],
+  "task_elimination[LacticAcid -> IV Liquid]": [
+   "REJECTED",
+   "CONDITIONAL"
+  ]
+ }
+}

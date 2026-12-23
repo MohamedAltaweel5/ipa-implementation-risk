@@ -1,0 +1,34 @@
+{
+ "experiment": "e3_candidates",
+ "config": {
+  "variant": "M3",
+  "replications": {
+   "TP0": 1,
+   "TP1": 200,
+   "TP2": 10
+  },
+  "folds": 5,
+  "split_repeats": 10,
+  "bootstrap": 2000,
+  "e2_run": "e2_fidelity_20261215T205754Z_7e0d639_42ff3383",
+  "contract_version": "1.0"
+ },
+ "commit": "4aedf54c0313d90e6a42e6c6b4bce923fe6ce589",
+ "clean_tree": true,
+ "uncommitted": [],
+ "command": "e3_candidates.py",
+ "started_utc": "2026-12-15T21:14:29.137856+00:00",
+ "log_sha256": "b501d2063678b9471e3cb1be04d961f924ae5be6ecc8154701bb57a24c7ae0ab",
+ "config_sha256": {
+  "clinical_rules.yaml": "8ac3a4792e4fc69c652e0b71e7e0f9901c4eb55eacf37f3d66f10f1bdb1eec3b",
+  "dependencies.yaml": "bfc86e1e6f308146f6076d8b5e43a94dca352d0ad4860829839a4a31c3cab20b",
+  "goals.yaml": "01a3e6e7f3344eb91094e720474f00465ea74a02a58a0928372fb408c37e7578",
+  "ssc_benchmark.yaml": "4e07b89fc2227225782bb0891113b886c6602f7b595ce709012e24ba4f10201c"
+ },
+ "versions": {
+  "python": "3.9.23",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1"
+ }
+}

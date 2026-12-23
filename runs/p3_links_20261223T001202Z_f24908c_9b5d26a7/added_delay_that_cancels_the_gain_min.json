@@ -1,0 +1,13 @@
+{
+ "parallelism[ER Sepsis Triage -> IV Liquid] | 3h_registration": 2,
+ "parallelism[IV Antibiotics -> IV Liquid] | 3h_registration": null,
+ "parallelism[IV Liquid -> IV Antibiotics] | 1h_registration": 13,
+ "parallelism[IV Liquid -> IV Antibiotics] | 1h_sepsis_triage": 20,
+ "parallelism[IV Liquid -> IV Antibiotics] | 3h_registration": 16,
+ "parallelism[IV Liquid -> IV Antibiotics] | 3h_sepsis_triage": 19,
+ "parallelism[LacticAcid -> IV Antibiotics] | 1h_registration": 7,
+ "parallelism[LacticAcid -> IV Antibiotics] | 1h_sepsis_triage": 16,
+ "parallelism[LacticAcid -> IV Antibiotics] | 3h_registration": 16,
+ "parallelism[LacticAcid -> IV Antibiotics] | 3h_sepsis_triage": 18,
+ "parallelism[LacticAcid -> IV Liquid] | 3h_registration": 16
+}

@@ -1,0 +1,64 @@
+# The one place that says when Phase II proposes, blocks, qualifies or leaves alone a redesign.
+#
+# Four questions, in this order:
+#   1 PROBLEM   is a published target missed?
+#   2 PATTERN   do the two steps really happen one after the other?
+#   3 ALLOWED   does the change break a rule or remove a required step?
+#   4 NEEDED    which patients could it help, and who already works that way?
+#
+# role
+#   block   a failure rejects the candidate; it stays visible with its reason but cannot be chosen
+#   unknown a failure leaves the candidate visible, not chosen, with what is missing
+#   note    never stops anything; it is printed beside the candidate
+#   exists  only asks that at least one patient shows it; without that there is nothing to change
+#   patient decided patient by patient
+#   always  a standing rule or statement
+#
+# basis
+#   guideline   read from a published guideline (the reading is ours, not reviewed by a clinician)
+#   catalogue   Reijers and Limam Mansar, Omega 33 (2005) 283-306
+#   log         counted in the event log
+#   ours        a choice of this project, no published source
+#   logic       follows from the structure itself
+#
+# History: numbers that used to stop a candidate (30 patients, half of the patients) and the test
+# "has the other order been seen before?" became notes on 23 December 2026. Reasons: a count does
+# not say whether a problem is worth solving, and what was never done may still be right. The
+# extension was decided AFTER the results of the first candidate (C2) and a quick estimate for
+# fluids had been seen. It is not blind and must be reported that way.
+version: 1
+
+numbers:                       # change here, nowhere else
+  together_minutes: 5          # two records at most this far apart count as done together
+  small_group: 30              # below this a count is marked "few patients"
+  usual_share: 0.5             # at or below this the order is marked "not the usual order"
+  min_donors: 30               # Phase III: below this the borrowed-time policies are not run
+
+wait_scenarios:                # the same two possibilities for every link whose wait is not known
+  apply_to_every_link: true
+  without_wait: S0
+  with_wait: S1
+
+conditions:
+  - {id: LATE, nr: 1, gate: PROBLEM, role: exists, basis: guideline, question: "How many patients with this order miss the target?", number: small_group, data: "config/ssc_benchmark.yaml, deviation_definitions"}
+  - {id: SEQ, nr: 2, gate: PATTERN, role: exists, basis: catalogue, question: "Is one step recorded after the other, by more than the 'together' limit?", number: usual_share}
+  - {id: FREE, nr: 3, gate: PATTERN, role: note, basis: log, question: "Has the other order been seen in the discovered process?"}
+  - {id: OPTIONAL, nr: 4, gate: PATTERN, role: note, basis: log, question: "Has the process been seen without this step?"}
+  - {id: LANES, nr: 5, gate: PATTERN, role: exists, basis: ours, question: "For a change limited to a group: how many are inside and outside it?", number: small_group}
+  - {id: ORDER_RULE, nr: 6, gate: ALLOWED, role: block, basis: guideline, question: "Does it keep the orders that must hold?", data: "config/clinical_rules.yaml, rules"}
+  - {id: GOVERNED_ACTIVITY, nr: 7, gate: ALLOWED, role: block, basis: guideline, question: "Does it keep every step that the benchmark asks for?", data: "config/ssc_benchmark.yaml, provisions"}
+  - {id: PREFERRED_ORDER, nr: 8, gate: ALLOWED, role: unknown, basis: guideline, question: "Does it avoid reversing an order that a guideline prefers?", data: "config/clinical_rules.yaml, relationships"}
+  - {id: WAIT, nr: 9, gate: ALLOWED, role: unknown, basis: log, question: "Is it known that the second step waited for the first?", data: "config/dependencies.yaml; if not known, both scenarios are examined"}
+  - {id: SELECTION, nr: 10, gate: ALLOWED, role: unknown, basis: guideline, question: "Is there a published basis for limiting the change to this group?", data: "config/clinical_rules.yaml, established_routing_attributes"}
+  - {id: STRUCTURE, nr: 11, gate: ALLOWED, role: block, basis: logic, question: "Can every step still start (no circular wait)?"}
+  - {id: RELEVANCE, nr: 12, gate: ALLOWED, role: block, basis: logic, question: "Does it act on the step that is late?"}
+  - {id: ALREADY_TOGETHER, nr: 13, gate: NEEDED, role: patient, basis: catalogue, question: "Are the two steps already done together in this patient? Then leave the patient unchanged.", number: together_minutes}
+  - {id: SAME_TREATMENT, nr: 14, gate: ALLOWED, role: always, basis: ours, question: "Is every unknown wait examined in the same way, with and without the wait?"}
+  - {id: PATIENT_STATE, nr: 15, gate: NEEDED, role: patient, basis: ours, question: "Per patient: in sequence, together and on time, or together and late?"}
+  - {id: NOT_IN_LOG, nr: 16, gate: ALLOWED, role: always, basis: guideline, question: "Which relevant requirement cannot be checked with this log?"}
+
+not_in_log:                    # condition 16
+  - activity: "blood cultures"
+    when_target_moves: ["IV Antibiotics"]
+    text: "Cultures should be taken before antimicrobials if this does not delay them substantially (under 45 min). The log has no culture event, so whether an earlier start would come before the cultures cannot be checked."
+    records: [G08, G12, G19]

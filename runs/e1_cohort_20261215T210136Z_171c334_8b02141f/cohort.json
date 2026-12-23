@@ -1,0 +1,383 @@
+{
+ "log": {
+  "sha256": "b501d2063678b9471e3cb1be04d961f924ae5be6ecc8154701bb57a24c7ae0ab",
+  "cases": 1050,
+  "events": 15214,
+  "activities": {
+   "Leucocytes": 3383,
+   "CRP": 3262,
+   "LacticAcid": 1466,
+   "Admission NC": 1182,
+   "ER Triage": 1053,
+   "ER Registration": 1050,
+   "ER Sepsis Triage": 1049,
+   "IV Antibiotics": 823,
+   "IV Liquid": 753,
+   "Release A": 671,
+   "Return ER": 294,
+   "Admission IC": 117,
+   "Release B": 56,
+   "Release C": 25,
+   "Release D": 24,
+   "Release E": 6
+  },
+  "duplicate_case_activity_time_rows": 7,
+  "events_sharing_a_timestamp": 7526,
+  "missing_flags": {
+   "InfectionSuspected": 0,
+   "SIRSCriteria2OrMore": 0,
+   "SIRSCritTachypnea": 0,
+   "SIRSCritHeartRate": 0,
+   "SIRSCritTemperature": 0,
+   "SIRSCritLeucos": 0,
+   "DisfuncOrg": 0,
+   "Hypotensie": 0,
+   "Hypoxie": 0,
+   "Oligurie": 0,
+   "Infusion": 0,
+   "DiagnosticLacticAcid": 0,
+   "DiagnosticBlood": 0
+  },
+  "missing_age": 55
+ },
+ "replay": {
+  "patients": 1050,
+  "events": 5542,
+  "max_error_seconds": 3.197442310920451e-12
+ },
+ "flow": {
+  "cases": 1050,
+  "no_antibiotic_event": 227,
+  "antibiotics_only_after_admission": [
+   "ECA",
+   "FL",
+   "GP",
+   "HZ",
+   "LGA",
+   "MO",
+   "N",
+   "PI",
+   "SJ",
+   "TEA",
+   "TN",
+   "XBA"
+  ],
+  "antibiotics_before_registration": [
+   "GW",
+   "LZ"
+  ],
+  "in_window": 811,
+  "primary_cohort": 809,
+  "registration_not_first_in_window": 29,
+  "registration_not_first_any_activity": 55,
+  "inherited_exceptions": {
+   "T>F": 42,
+   "R>F": 16,
+   "T>A": 7,
+   "R>S": 7,
+   "R>T": 6,
+   "R>L": 3
+  }
+ },
+ "baseline_primary": {
+  "att_1h_R": {
+   "num": 282,
+   "den": 809,
+   "pct": 34.857849196538936
+  },
+  "att_3h_R": {
+   "num": 590,
+   "den": 809,
+   "pct": 72.92954264524104
+  },
+  "att_1h_S": {
+   "num": 333,
+   "den": 809,
+   "pct": 41.161928306551296
+  },
+  "att_3h_S": {
+   "num": 628,
+   "den": 809,
+   "pct": 77.62669962917181
+  },
+  "fluid_3h_R": {
+   "num": 585,
+   "den": 722,
+   "pct": 81.02493074792244
+  },
+  "lactate_recorded": {
+   "num": 846,
+   "den": 1050,
+   "pct": 80.57142857142857
+  },
+  "lactate_recorded_primary": {
+   "num": 767,
+   "den": 809,
+   "pct": 94.80840543881335
+  },
+  "lactate_3h_S": {
+   "num": 840,
+   "den": 840,
+   "pct": 100.0
+  },
+  "screened": {
+   "num": 1043,
+   "den": 1050,
+   "pct": 99.33333333333333
+  },
+  "tta_r": {
+   "n": 809,
+   "median": 1.8572222222222223,
+   "mean": 2.070682598544156
+  },
+  "tta_s": {
+   "n": 809,
+   "median": 1.5461111111111112,
+   "mean": 1.7626699629171818
+  },
+  "cycle": {
+   "n": 1050,
+   "median": 1.3199999999999998,
+   "mean": 1.9134978835978835
+  },
+  "cycle_primary": {
+   "n": 809,
+   "median": 1.9913888888888889,
+   "mean": 2.317110630407911
+  }
+ },
+ "legacy_definition": {
+  "1h": {
+   "num": 284,
+   "den": 823,
+   "pct": 34.50789793438639
+  },
+  "3h": {
+   "num": 595,
+   "den": 823,
+   "pct": 72.29647630619684
+  },
+  "median_h": 1.8827777777777779,
+  "note": "823 cases; counts two negative intervals as met"
+ },
+ "missing_record_scenarios_1h": {
+  "excluded": {
+   "num": 282,
+   "den": 809,
+   "pct": 34.857849196538936
+  },
+  "all_missing_scored_missed": {
+   "num": 284,
+   "den": 1050,
+   "pct": 27.047619047619047
+  },
+  "all_missing_scored_met": {
+   "num": 511,
+   "den": 1050,
+   "pct": 48.666666666666664
+  },
+  "note": "assumptions about missing records; not confidence intervals"
+ },
+ "no_antibiotic_profile": {
+  "n": 227,
+  "InfectionSuspected": {
+   "num": 35,
+   "den": 227,
+   "pct": 15.418502202643172
+  },
+  "SIRSCriteria2OrMore": {
+   "num": 37,
+   "den": 227,
+   "pct": 16.29955947136564
+  },
+  "SIRSCritTachypnea": {
+   "num": 36,
+   "den": 227,
+   "pct": 15.859030837004406
+  },
+  "SIRSCritHeartRate": {
+   "num": 55,
+   "den": 227,
+   "pct": 24.229074889867842
+  },
+  "SIRSCritTemperature": {
+   "num": 46,
+   "den": 227,
+   "pct": 20.26431718061674
+  },
+  "SIRSCritLeucos": {
+   "num": 0,
+   "den": 227,
+   "pct": 0.0
+  },
+  "DisfuncOrg": {
+   "num": 2,
+   "den": 227,
+   "pct": 0.8810572687224669
+  },
+  "Hypotensie": {
+   "num": 0,
+   "den": 227,
+   "pct": 0.0
+  },
+  "Hypoxie": {
+   "num": 1,
+   "den": 227,
+   "pct": 0.44052863436123346
+  },
+  "Oligurie": {
+   "num": 1,
+   "den": 227,
+   "pct": 0.44052863436123346
+  },
+  "Infusion": {
+   "num": 8,
+   "den": 227,
+   "pct": 3.5242290748898677
+  },
+  "DiagnosticLacticAcid": {
+   "num": 25,
+   "den": 227,
+   "pct": 11.013215859030836
+  },
+  "DiagnosticBlood": {
+   "num": 34,
+   "den": 227,
+   "pct": 14.977973568281937
+  },
+  "age_mean": 64.29223744292237,
+  "age_missing": 8,
+  "lactate_recorded": {
+   "num": 71,
+   "den": 227,
+   "pct": 31.277533039647576
+  },
+  "fluid_recorded": {
+   "num": 0,
+   "den": 227,
+   "pct": 0.0
+  },
+  "lactate_gt2": {
+   "num": 20,
+   "den": 70,
+   "pct": 28.571428571428573
+  },
+  "admitted_ward": {
+   "num": 102,
+   "den": 227,
+   "pct": 44.93392070484582
+  },
+  "admitted_icu": {
+   "num": 10,
+   "den": 227,
+   "pct": 4.405286343612334
+  },
+  "any_release": {
+   "num": 101,
+   "den": 227,
+   "pct": 44.49339207048458
+  },
+  "events_median": 6.0
+ },
+ "antibiotic_profile": {
+  "n": 823,
+  "InfectionSuspected": {
+   "num": 813,
+   "den": 823,
+   "pct": 98.78493317132443
+  },
+  "SIRSCriteria2OrMore": {
+   "num": 816,
+   "den": 823,
+   "pct": 99.1494532199271
+  },
+  "SIRSCritTachypnea": {
+   "num": 565,
+   "den": 823,
+   "pct": 68.65127582017011
+  },
+  "SIRSCritHeartRate": {
+   "num": 756,
+   "den": 823,
+   "pct": 91.85905224787363
+  },
+  "SIRSCritTemperature": {
+   "num": 755,
+   "den": 823,
+   "pct": 91.73754556500607
+  },
+  "SIRSCritLeucos": {
+   "num": 49,
+   "den": 823,
+   "pct": 5.953827460510328
+  },
+  "DisfuncOrg": {
+   "num": 67,
+   "den": 823,
+   "pct": 8.140947752126367
+  },
+  "Hypotensie": {
+   "num": 54,
+   "den": 823,
+   "pct": 6.561360874848116
+  },
+  "Hypoxie": {
+   "num": 19,
+   "den": 823,
+   "pct": 2.3086269744835968
+  },
+  "Oligurie": {
+   "num": 24,
+   "den": 823,
+   "pct": 2.9161603888213854
+  },
+  "Infusion": {
+   "num": 788,
+   "den": 823,
+   "pct": 95.74726609963548
+  },
+  "DiagnosticLacticAcid": {
+   "num": 779,
+   "den": 823,
+   "pct": 94.65370595382745
+  },
+  "DiagnosticBlood": {
+   "num": 789,
+   "den": 823,
+   "pct": 95.86877278250304
+  },
+  "age_mean": 71.85567010309278,
+  "age_missing": 47,
+  "lactate_recorded": {
+   "num": 789,
+   "den": 823,
+   "pct": 95.86877278250304
+  },
+  "fluid_recorded": {
+   "num": 753,
+   "den": 823,
+   "pct": 91.49453219927096
+  },
+  "lactate_gt2": {
+   "num": 282,
+   "den": 787,
+   "pct": 35.832274459974585
+  },
+  "admitted_ward": {
+   "num": 698,
+   "den": 823,
+   "pct": 84.81166464155528
+  },
+  "admitted_icu": {
+   "num": 100,
+   "den": 823,
+   "pct": 12.15066828675577
+  },
+  "any_release": {
+   "num": 681,
+   "den": 823,
+   "pct": 82.7460510328068
+  },
+  "events_median": 14.0
+ }
+}

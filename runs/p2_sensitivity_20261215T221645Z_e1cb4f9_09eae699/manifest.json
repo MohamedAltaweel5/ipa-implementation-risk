@@ -1,0 +1,44 @@
+{
+ "experiment": "p2_sensitivity",
+ "config": {
+  "changes": [
+   "as committed",
+   "S1 deleted",
+   "G14 does not cover lactate",
+   "G14 covers lactate",
+   "same kind of scenario declared for fluids -> antibiotics as well",
+   "scenario declared for fluids -> antibiotics instead",
+   "minimum group 1",
+   "minimum group 7",
+   "minimum group 8",
+   "minimum group 10",
+   "minimum group 50",
+   "minimum group 100",
+   "majority 0.6",
+   "majority 0.7",
+   "majority 0.8",
+   "majority 0.85",
+   "majority 0.9"
+  ]
+ },
+ "commit": "e1cb4f9182a9238aaf088d36608eabea2476f111",
+ "clean_tree": false,
+ "uncommitted": [
+  "?? experiments/p2_sensitivity.py"
+ ],
+ "command": "p2_sensitivity.py",
+ "started_utc": "2026-12-15T22:16:45.442783+00:00",
+ "log_sha256": "b501d2063678b9471e3cb1be04d961f924ae5be6ecc8154701bb57a24c7ae0ab",
+ "config_sha256": {
+  "clinical_rules.yaml": "48f117f02ea1422570c410216b64c9fda8cd22c676e442abcb97e7b99df78b41",
+  "dependencies.yaml": "bfc86e1e6f308146f6076d8b5e43a94dca352d0ad4860829839a4a31c3cab20b",
+  "goals.yaml": "01a3e6e7f3344eb91094e720474f00465ea74a02a58a0928372fb408c37e7578",
+  "ssc_benchmark.yaml": "67253f733b6273a0c1514bbca94519dd2978625765c1f7ba97c8e9c305d1eed9"
+ },
+ "versions": {
+  "python": "3.9.23",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1"
+ }
+}

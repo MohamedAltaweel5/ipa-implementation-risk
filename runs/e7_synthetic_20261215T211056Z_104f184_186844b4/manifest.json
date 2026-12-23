@@ -1,0 +1,26 @@
+{
+ "experiment": "e7_synthetic",
+ "config": {
+  "patients": 1500,
+  "cohorts": 60,
+  "target_h": 1
+ },
+ "commit": "104f1847818eac34a5cfc854a0780f5e01dab505",
+ "clean_tree": true,
+ "uncommitted": [],
+ "command": "e7_synthetic.py",
+ "started_utc": "2026-12-15T21:10:56.437951+00:00",
+ "log_sha256": null,
+ "config_sha256": {
+  "clinical_rules.yaml": "8ac3a4792e4fc69c652e0b71e7e0f9901c4eb55eacf37f3d66f10f1bdb1eec3b",
+  "dependencies.yaml": "bfc86e1e6f308146f6076d8b5e43a94dca352d0ad4860829839a4a31c3cab20b",
+  "goals.yaml": "01a3e6e7f3344eb91094e720474f00465ea74a02a58a0928372fb408c37e7578",
+  "ssc_benchmark.yaml": "4e07b89fc2227225782bb0891113b886c6602f7b595ce709012e24ba4f10201c"
+ },
+ "versions": {
+  "python": "3.9.23",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1"
+ }
+}

@@ -1,6 +1,6 @@
 # --- Raw event log: distributed by 4TU.ResearchData under its own terms. ----------
 # Not redistributed here; obtain it via the DOI in README.md and place it in data/.
-data/
+/data/
 *.xes
 *.xes.gz
 
@@ -19,3 +19,7 @@ env/
 
 # --- OS files -----------------------------------------------------------------------
 .DS_Store
+
+# --- Patient-level tables: rebuilt by experiments/, never committed ------------------
+runs/**/patients*.csv.gz
+runs/**/events.csv.gz

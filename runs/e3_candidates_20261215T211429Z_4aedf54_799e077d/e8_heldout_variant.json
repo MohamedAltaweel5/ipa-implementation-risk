@@ -1,0 +1,29 @@
+{
+ "observed_antibiotics_first": {
+  "n": 116,
+  "median_min": 1.7583333333333324,
+  "within_1h_pct": 100.0,
+  "within_3h_pct": 100.0
+ },
+ "TP0_prediction_own_lag_after_lactate": {
+  "n": 649,
+  "median_min": 105.91666666666666,
+  "within_1h_pct": 34.82280431432974,
+  "within_3h_pct": 78.27426810477658,
+  "emd_h": 1.6881760253027056
+ },
+ "TP1_TP2": {
+  "n": 52,
+  "median_min": 15.391666666666667,
+  "within_1h_pct": 57.692307692307686,
+  "within_3h_pct": 84.61538461538461,
+  "emd_h": 1.124319739168877
+ },
+ "unchanged_process_lag": {
+  "n": 649,
+  "median_min": 119.06666666666666,
+  "within_1h_pct": 31.2788906009245,
+  "within_3h_pct": 73.80585516178738
+ },
+ "warning": "The group is defined by antibiotics coming before lactate, so short lags are over-represented. Agreement or disagreement is not causal evidence."
+}

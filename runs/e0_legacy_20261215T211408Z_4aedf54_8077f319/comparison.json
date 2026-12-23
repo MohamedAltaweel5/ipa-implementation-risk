@@ -1,0 +1,60 @@
+{
+ "exit_code": 0,
+ "legacy_tests": "6 passed, 13 warnings in 2.69s",
+ "results_json_sha256": "e30ad7aa0216550c9b2951856246330eb82ebe57212605e22fd71909cd4e20bc",
+ "files": {
+  "outputs/figures/fig5_tta_distribution.png": {
+   "identical_bytes": false,
+   "same_size": true,
+   "pixels_different_pct": 0.0
+  },
+  "outputs/figures/fig6_1_discovered_petri_net.png": {
+   "identical_bytes": false,
+   "same_size": false,
+   "pixels_different_pct": null
+  },
+  "outputs/figures/fig6_2_bottlenecks.png": {
+   "identical_bytes": false,
+   "same_size": true,
+   "pixels_different_pct": 0.0
+  },
+  "outputs/figures/fig6_2_dfg_performance.png": {
+   "identical_bytes": false,
+   "same_size": true,
+   "pixels_different_pct": 0.0
+  },
+  "outputs/figures/fig6_3_candidate_structure.png": {
+   "identical_bytes": false,
+   "same_size": true,
+   "pixels_different_pct": 0.0
+  },
+  "outputs/figures/fig6_4_simulation_results.png": {
+   "identical_bytes": false,
+   "same_size": true,
+   "pixels_different_pct": 0.0
+  },
+  "outputs/figures/fig6_5_fidelity.png": {
+   "identical_bytes": false,
+   "same_size": true,
+   "pixels_different_pct": 0.0
+  },
+  "outputs/figures/view_dfg_frequency.png": {
+   "identical_bytes": false,
+   "same_size": true,
+   "pixels_different_pct": 0.0
+  },
+  "outputs/models/er_core_petri_net.pnml": {
+   "identical_bytes": false,
+   "same_net_structure": true
+  },
+  "outputs/placeholder_map.json": {
+   "identical_bytes": true
+  },
+  "outputs/placeholder_map.md": {
+   "identical_bytes": true
+  },
+  "outputs/results.json": {
+   "identical_bytes": true
+  }
+ }
+}

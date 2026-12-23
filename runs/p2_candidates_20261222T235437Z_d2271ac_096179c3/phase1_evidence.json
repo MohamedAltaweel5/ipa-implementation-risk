@@ -1,0 +1,501 @@
+{
+ "net_checksum": "1fedb8455a3fd3732c02f6de5f43d9811f14d8f6a722c86f7660a027deb713a6",
+ "pairs": {
+  "ER Registration|ER Triage": {
+   "both": 1050,
+   "x_first": 1044,
+   "y_first": 6,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": false
+   },
+   "direct_step": {
+    "n": 978,
+    "mean_h": 0.178,
+    "median_h": 0.133
+   }
+  },
+  "ER Registration|ER Sepsis Triage": {
+   "both": 1043,
+   "x_first": 1036,
+   "y_first": 7,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": false
+   },
+   "direct_step": {
+    "n": 11,
+    "mean_h": 0.055,
+    "median_h": 0.035
+   }
+  },
+  "ER Registration|LacticAcid": {
+   "both": 846,
+   "x_first": 843,
+   "y_first": 3,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": false
+   },
+   "direct_step": {
+    "n": 38,
+    "mean_h": 0.297,
+    "median_h": 0.226
+   }
+  },
+  "ER Registration|IV Liquid": {
+   "both": 722,
+   "x_first": 706,
+   "y_first": 16,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": false
+   },
+   "direct_step": {
+    "n": 22,
+    "mean_h": 0.081,
+    "median_h": 0.072
+   }
+  },
+  "ER Registration|IV Antibiotics": {
+   "both": 811,
+   "x_first": 809,
+   "y_first": 2,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": false
+   },
+   "direct_step": null
+  },
+  "ER Triage|ER Registration": {
+   "both": 1050,
+   "x_first": 6,
+   "y_first": 1044,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": false
+   },
+   "direct_step": {
+    "n": 5,
+    "mean_h": 0.923,
+    "median_h": 0.308
+   }
+  },
+  "ER Triage|ER Sepsis Triage": {
+   "both": 1043,
+   "x_first": 1026,
+   "y_first": 17,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": false
+   },
+   "direct_step": {
+    "n": 925,
+    "mean_h": 0.076,
+    "median_h": 0.007
+   }
+  },
+  "ER Triage|LacticAcid": {
+   "both": 846,
+   "x_first": 808,
+   "y_first": 38,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": false
+   },
+   "direct_step": {
+    "n": 105,
+    "mean_h": 0.284,
+    "median_h": 0.233
+   }
+  },
+  "ER Triage|IV Liquid": {
+   "both": 722,
+   "x_first": 680,
+   "y_first": 42,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": false
+   },
+   "direct_step": {
+    "n": 12,
+    "mean_h": 0.266,
+    "median_h": 0.226
+   }
+  },
+  "ER Triage|IV Antibiotics": {
+   "both": 811,
+   "x_first": 804,
+   "y_first": 7,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": false
+   },
+   "direct_step": {
+    "n": 1,
+    "mean_h": 0.581,
+    "median_h": 0.581
+   }
+  },
+  "ER Sepsis Triage|ER Registration": {
+   "both": 1043,
+   "x_first": 7,
+   "y_first": 1036,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 5,
+    "mean_h": 2.086,
+    "median_h": 0.075
+   }
+  },
+  "ER Sepsis Triage|ER Triage": {
+   "both": 1043,
+   "x_first": 17,
+   "y_first": 1026,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 6,
+    "mean_h": 0.259,
+    "median_h": 0.154
+   }
+  },
+  "ER Sepsis Triage|LacticAcid": {
+   "both": 840,
+   "x_first": 706,
+   "y_first": 134,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 482,
+    "mean_h": 0.293,
+    "median_h": 0.235
+   }
+  },
+  "ER Sepsis Triage|IV Liquid": {
+   "both": 720,
+   "x_first": 671,
+   "y_first": 49,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 297,
+    "mean_h": 0.299,
+    "median_h": 0.007
+   }
+  },
+  "ER Sepsis Triage|IV Antibiotics": {
+   "both": 811,
+   "x_first": 810,
+   "y_first": 0,
+   "same_time": 1,
+   "net": {
+    "x_first": true,
+    "y_first": false,
+    "y_without_x": false
+   },
+   "direct_step": {
+    "n": 83,
+    "mean_h": 0.841,
+    "median_h": 0.091
+   }
+  },
+  "LacticAcid|ER Registration": {
+   "both": 846,
+   "x_first": 3,
+   "y_first": 843,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 3,
+    "mean_h": 0.622,
+    "median_h": 0.522
+   }
+  },
+  "LacticAcid|ER Triage": {
+   "both": 846,
+   "x_first": 38,
+   "y_first": 808,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 33,
+    "mean_h": 0.094,
+    "median_h": 0.074
+   }
+  },
+  "LacticAcid|ER Sepsis Triage": {
+   "both": 840,
+   "x_first": 134,
+   "y_first": 706,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 93,
+    "mean_h": 0.622,
+    "median_h": 0.286
+   }
+  },
+  "LacticAcid|IV Liquid": {
+   "both": 692,
+   "x_first": 452,
+   "y_first": 239,
+   "same_time": 1,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 314,
+    "mean_h": 1.96,
+    "median_h": 1.914
+   }
+  },
+  "LacticAcid|IV Antibiotics": {
+   "both": 769,
+   "x_first": 649,
+   "y_first": 118,
+   "same_time": 2,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 229,
+    "mean_h": 1.695,
+    "median_h": 1.628
+   }
+  },
+  "IV Liquid|ER Registration": {
+   "both": 722,
+   "x_first": 16,
+   "y_first": 706,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 15,
+    "mean_h": 0.204,
+    "median_h": 0.035
+   }
+  },
+  "IV Liquid|ER Triage": {
+   "both": 722,
+   "x_first": 42,
+   "y_first": 680,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 23,
+    "mean_h": 0.083,
+    "median_h": 0.076
+   }
+  },
+  "IV Liquid|ER Sepsis Triage": {
+   "both": 720,
+   "x_first": 49,
+   "y_first": 671,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 7,
+    "mean_h": 0.859,
+    "median_h": 0.289
+   }
+  },
+  "IV Liquid|LacticAcid": {
+   "both": 692,
+   "x_first": 239,
+   "y_first": 452,
+   "same_time": 1,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 115,
+    "mean_h": 0.254,
+    "median_h": 0.138
+   }
+  },
+  "IV Liquid|IV Antibiotics": {
+   "both": 719,
+   "x_first": 631,
+   "y_first": 41,
+   "same_time": 47,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 498,
+    "mean_h": 0.24,
+    "median_h": 0.002
+   }
+  },
+  "IV Antibiotics|ER Registration": {
+   "both": 811,
+   "x_first": 2,
+   "y_first": 809,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 1,
+    "mean_h": 0.194,
+    "median_h": 0.194
+   }
+  },
+  "IV Antibiotics|ER Triage": {
+   "both": 811,
+   "x_first": 7,
+   "y_first": 804,
+   "same_time": 0,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 6,
+    "mean_h": 0.101,
+    "median_h": 0.036
+   }
+  },
+  "IV Antibiotics|ER Sepsis Triage": {
+   "both": 811,
+   "x_first": 0,
+   "y_first": 810,
+   "same_time": 1,
+   "net": {
+    "x_first": false,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": null
+  },
+  "IV Antibiotics|LacticAcid": {
+   "both": 769,
+   "x_first": 118,
+   "y_first": 649,
+   "same_time": 2,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 114,
+    "mean_h": 0.424,
+    "median_h": 0.15
+   }
+  },
+  "IV Antibiotics|IV Liquid": {
+   "both": 719,
+   "x_first": 41,
+   "y_first": 631,
+   "same_time": 47,
+   "net": {
+    "x_first": true,
+    "y_first": true,
+    "y_without_x": true
+   },
+   "direct_step": {
+    "n": 63,
+    "mean_h": 1.9,
+    "median_h": 0.001
+   }
+  }
+ },
+ "attributes_examined": [
+  "DiagnosticArtAstrup",
+  "DiagnosticBlood",
+  "DiagnosticECG",
+  "DiagnosticIC",
+  "DiagnosticLacticAcid",
+  "DiagnosticLiquor",
+  "DiagnosticOther",
+  "DiagnosticSputum",
+  "DiagnosticUrinaryCulture",
+  "DiagnosticUrinarySediment",
+  "DiagnosticXthorax",
+  "DisfuncOrg",
+  "Hypotensie",
+  "Hypoxie",
+  "InfectionSuspected",
+  "Infusion",
+  "Oligurie",
+  "SIRSCritHeartRate",
+  "SIRSCritLeucos",
+  "SIRSCritTachypnea",
+  "SIRSCritTemperature",
+  "SIRSCriteria2OrMore"
+ ]
+}

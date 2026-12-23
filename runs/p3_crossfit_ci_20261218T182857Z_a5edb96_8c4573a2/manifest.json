@@ -1,0 +1,57 @@
+{
+ "experiment": "p3_crossfit_ci",
+ "config": {
+  "artifact": "/home/claude/sepsis-ipa-pipeline/runs/p2_candidates_20261215T221428Z_e1cb4f9_a27d7a6d/candidates.json",
+  "artifact_sha256": "a256f594d926473378ef0052f50b69f4545df9dd64c82209e657b58df11e70c2",
+  "B": 2000,
+  "M": 10,
+  "bootstrap_seed_root": 20261218,
+  "engine_point_splits": "folds(P, s) for s in 0..9, seed 20261215, as p3_common.py",
+  "resampling_unit": "case, all 1,050",
+  "stored_runs": [
+   "p3_eligible_20261215T221442Z_e1cb4f9_0ffb353c",
+   "p3_diagnostic_20261215T221510Z_e1cb4f9_7492d201",
+   "e3_candidates_20261215T211429Z_4aedf54_799e077d"
+  ],
+  "candidates": {
+   "C2": "ELIGIBLE",
+   "C1": "DIAGNOSTIC",
+   "C3": "DIAGNOSTIC",
+   "C4": "DIAGNOSTIC"
+  }
+ },
+ "commit": "a5edb9695651175ea82dcf8e2969c29e6375b14d",
+ "clean_tree": false,
+ "uncommitted": [
+  "?? experiments/p3_crossfit_ci.py",
+  "?? src/phase3_des/crossfit.py",
+  "?? tests/unit/test_crossfit.py"
+ ],
+ "command": "p3_crossfit_ci.py /home/claude/sepsis-ipa-pipeline/runs/p2_candidates_20261215T221428Z_e1cb4f9_a27d7a6d/candidates.json 2000 10",
+ "started_utc": "2026-12-18T18:28:57.452424+00:00",
+ "log_sha256": "b501d2063678b9471e3cb1be04d961f924ae5be6ecc8154701bb57a24c7ae0ab",
+ "config_sha256": {
+  "clinical_rules.yaml": "48f117f02ea1422570c410216b64c9fda8cd22c676e442abcb97e7b99df78b41",
+  "dependencies.yaml": "bfc86e1e6f308146f6076d8b5e43a94dca352d0ad4860829839a4a31c3cab20b",
+  "goals.yaml": "01a3e6e7f3344eb91094e720474f00465ea74a02a58a0928372fb408c37e7578",
+  "ssc_benchmark.yaml": "67253f733b6273a0c1514bbca94519dd2978625765c1f7ba97c8e9c305d1eed9"
+ },
+ "versions": {
+  "python": "3.9.23",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1"
+ },
+ "code_sha256": {
+  "src/phase3_des/crossfit.py": "950e8ba5d9bf73e34b4eb3b9981eabe90fc6422edc3f2e950798cbfd35d50f9e",
+  "experiments/p3_crossfit_ci.py": "dd317d303c6ab23bfa5ee4e3c9c5a35bdfb5dc4a9a12f9d4505f8f9bff2473c8",
+  "src/phase3_des/timing.py": "2a7b42438ddc0b39947dd2af8f35ad3481e41c24cfa3e2b05fb70882f29bb46c",
+  "src/phase3_des/fidelity.py": "428414bb196e05c5dbff6108b885fca16a665286f205f820c542622cf9306291",
+  "src/phase3_des/candidates.py": "221d07abfd176a40bad98455c55a72242e6a6795be4c1db4002e86fb3d2aa0e0"
+ },
+ "artifact_file_sha256": "8de874cecc6135048540a3e0d24de7ac271e2cda79d9e5060e38b369da0c3ef0",
+ "finished_seconds": 206.4,
+ "draws_ok": 2000,
+ "draws_failed": 0,
+ "scope_note": "Intervals cover sampling of cases, donor availability and fold split. They do not cover whether the wait (S1) is clinically true or whether the structural model holds in the hospital."
+}

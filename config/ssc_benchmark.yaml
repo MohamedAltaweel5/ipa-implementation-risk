@@ -94,3 +94,15 @@ undiagnosable:
     reason: "No corresponding activity in the log."
   - provision: "30 mL/kg crystalloid volume adequacy"
     reason: "IV Liquid records no volume; only timing is observable."
+
+# --- Executable deviation definitions (added 16 December 2026) -----------------------
+# Read by src/phase2_diagnosis/deviations.py. The submitted pipeline reads only
+# `provisions` above. Attainment of a modelled target is not guideline compliance.
+deviation_definitions:
+  - {id: DEV-A1, benchmark: antibiotics_1h, guideline_records: [G01, G02, G03], activity: "IV Antibiotics", kind: interval, origin: "ER Registration", target_hours: 1.0, population: "possible shock or high likelihood of sepsis (1 h)", assumption: uniform_target, evidence_grade: proxy, limitations: "recognition, likelihood and shock are not recorded; registration is not recognition"}
+  - {id: DEV-A3, benchmark: antibiotics_3h, guideline_records: [G02], activity: "IV Antibiotics", kind: interval, origin: "ER Registration", target_hours: 3.0, population: "possible sepsis without shock (3 h)", assumption: uniform_target, evidence_grade: proxy, limitations: "as DEV-A1"}
+  - {id: DEV-F3, benchmark: fluids_3h, guideline_records: [G05], activity: "IV Liquid", kind: interval, origin: "ER Registration", target_hours: 3.0, population: "sepsis-induced hypoperfusion or septic shock", assumption: uniform_target, evidence_grade: proxy, limitations: "time only; volume and indication are not recorded"}
+  - {id: DEV-L, benchmark: lactate_measured, guideline_records: [G04], activity: "LacticAcid", kind: occurrence, population: "suspected sepsis", assumption: uniform_target, evidence_grade: proxy, limitations: "not recorded is not proof of omission"}
+  - {id: DEV-S, benchmark: sepsis_screening, guideline_records: [G06], activity: "ER Sepsis Triage", kind: occurrence, population: "hospitals, not patients", assumption: uniform_target, evidence_grade: proxy, limitations: "a system-level recommendation; not recorded is not proof of omission"}
+declared_assumptions:
+  uniform_target: "Every patient is measured against the same target. Who belongs to the guideline population is not recorded."

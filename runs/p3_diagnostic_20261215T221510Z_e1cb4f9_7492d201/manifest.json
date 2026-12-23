@@ -1,0 +1,90 @@
+{
+ "experiment": "p3_diagnostic",
+ "config": {
+  "artifact": "../runs/p2_candidates_20261215T221428Z_e1cb4f9_a27d7a6d/candidates.json",
+  "artifact_sha256": "a256f594d926473378ef0052f50b69f4545df9dd64c82209e657b58df11e70c2",
+  "replications": {
+   "TP0": 1,
+   "TP1": 200,
+   "TP2": 10
+  },
+  "candidates": [
+   {
+    "candidate_id": "resequencing[LacticAcid -> IV Antibiotics]",
+    "candidate_name": "C1",
+    "operator": "resequence",
+    "first": "LacticAcid",
+    "target": "IV Antibiotics",
+    "attribute": null,
+    "status": "UNKNOWN",
+    "evaluation_class": "DIAGNOSTIC",
+    "conditions": [
+     "IV Antibiotics waits for LacticAcid (assumed in S1)",
+     "uniform_target: Every patient is measured against the same target. Who belongs to the guideline population is not recorded."
+    ],
+    "structures": [
+     "S0",
+     "S1"
+    ],
+    "artifact_sha256": "a256f594d926473378ef0052f50b69f4545df9dd64c82209e657b58df11e70c2"
+   },
+   {
+    "candidate_id": "triage[LacticAcid -> IV Antibiotics | InfectionSuspected=true]",
+    "candidate_name": "C3",
+    "operator": "release_dependency",
+    "first": "LacticAcid",
+    "target": "IV Antibiotics",
+    "attribute": "InfectionSuspected",
+    "status": "UNKNOWN",
+    "evaluation_class": "DIAGNOSTIC",
+    "conditions": [
+     "IV Antibiotics waits for LacticAcid (assumed in S1)",
+     "uniform_target: Every patient is measured against the same target. Who belongs to the guideline population is not recorded."
+    ],
+    "structures": [
+     "S0",
+     "S1"
+    ],
+    "artifact_sha256": "a256f594d926473378ef0052f50b69f4545df9dd64c82209e657b58df11e70c2"
+   },
+   {
+    "candidate_id": "task_elimination[LacticAcid -> IV Antibiotics]",
+    "candidate_name": "C4",
+    "operator": "remove_activity",
+    "first": "LacticAcid",
+    "target": "IV Antibiotics",
+    "attribute": null,
+    "status": "REJECTED",
+    "evaluation_class": "DIAGNOSTIC",
+    "conditions": [
+     "IV Antibiotics waits for LacticAcid (assumed in S1)",
+     "uniform_target: Every patient is measured against the same target. Who belongs to the guideline population is not recorded."
+    ],
+    "structures": [
+     "S0",
+     "S1"
+    ],
+    "artifact_sha256": "a256f594d926473378ef0052f50b69f4545df9dd64c82209e657b58df11e70c2"
+   }
+  ],
+  "label": "DIAGNOSTIC: not eligible, not ranked, not a claim"
+ },
+ "commit": "e1cb4f9182a9238aaf088d36608eabea2476f111",
+ "clean_tree": true,
+ "uncommitted": [],
+ "command": "p3_diagnostic.py ../runs/p2_candidates_20261215T221428Z_e1cb4f9_a27d7a6d/candidates.json C1 C3 C4",
+ "started_utc": "2026-12-15T22:15:10.608742+00:00",
+ "log_sha256": "b501d2063678b9471e3cb1be04d961f924ae5be6ecc8154701bb57a24c7ae0ab",
+ "config_sha256": {
+  "clinical_rules.yaml": "48f117f02ea1422570c410216b64c9fda8cd22c676e442abcb97e7b99df78b41",
+  "dependencies.yaml": "bfc86e1e6f308146f6076d8b5e43a94dca352d0ad4860829839a4a31c3cab20b",
+  "goals.yaml": "01a3e6e7f3344eb91094e720474f00465ea74a02a58a0928372fb408c37e7578",
+  "ssc_benchmark.yaml": "67253f733b6273a0c1514bbca94519dd2978625765c1f7ba97c8e9c305d1eed9"
+ },
+ "versions": {
+  "python": "3.9.23",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1"
+ }
+}

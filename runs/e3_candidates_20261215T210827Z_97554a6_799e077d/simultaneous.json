@@ -1,0 +1,152 @@
+{
+ "TP0": {
+  "C1=C2=C4 vs baseline": {
+   "difference": 1.8541409147095178,
+   "sim95": [
+    0.8652657601977751,
+    2.8430160692212603
+   ],
+   "by_construction": false
+  },
+  "C3 vs baseline": {
+   "difference": 1.8541409147095178,
+   "sim95": [
+    0.8652657601977751,
+    2.8430160692212603
+   ],
+   "by_construction": false
+  },
+  "C1=C2=C4 vs C3": {
+   "difference": 0.0,
+   "sim95": [
+    0.0,
+    0.0
+   ],
+   "by_construction": true
+  },
+  "C1 vs C2": {
+   "difference": 0.0,
+   "sim95": [
+    0.0,
+    0.0
+   ],
+   "by_construction": true
+  },
+  "C1 vs C4": {
+   "difference": 0.0,
+   "sim95": [
+    0.0,
+    0.0
+   ],
+   "by_construction": true
+  },
+  "C2 vs C4": {
+   "difference": 0.0,
+   "sim95": [
+    0.0,
+    0.0
+   ],
+   "by_construction": true
+  }
+ },
+ "TP1": {
+  "C1=C2=C4 vs baseline": {
+   "difference": 33.42439337042732,
+   "sim95": [
+    24.817034905142698,
+    42.03175183571194
+   ],
+   "by_construction": false
+  },
+  "C3 vs baseline": {
+   "difference": 33.062609777313256,
+   "sim95": [
+    24.53796062813793,
+    41.58725892648858
+   ],
+   "by_construction": false
+  },
+  "C1=C2=C4 vs C3": {
+   "difference": 0.36178359311406183,
+   "sim95": [
+    -0.1107401124623773,
+    0.8343072986905009
+   ],
+   "by_construction": false
+  },
+  "C1 vs C2": {
+   "difference": 0.0,
+   "sim95": [
+    0.0,
+    0.0
+   ],
+   "by_construction": true
+  },
+  "C1 vs C4": {
+   "difference": 0.0,
+   "sim95": [
+    0.0,
+    0.0
+   ],
+   "by_construction": true
+  },
+  "C2 vs C4": {
+   "difference": 0.0,
+   "sim95": [
+    0.0,
+    0.0
+   ],
+   "by_construction": true
+  }
+ },
+ "TP2": {
+  "C1=C2=C4 vs baseline": {
+   "difference": 33.37453646477132,
+   "sim95": [
+    24.103831891223734,
+    42.6452410383189
+   ],
+   "by_construction": false
+  },
+  "C3 vs baseline": {
+   "difference": 33.00370828182942,
+   "sim95": [
+    23.835990354260474,
+    42.17142620939836
+   ],
+   "by_construction": false
+  },
+  "C1=C2=C4 vs C3": {
+   "difference": 0.37082818294189934,
+   "sim95": [
+    -0.07755702446081708,
+    0.8192133903446157
+   ],
+   "by_construction": false
+  },
+  "C1 vs C2": {
+   "difference": 0.0,
+   "sim95": [
+    0.0,
+    0.0
+   ],
+   "by_construction": true
+  },
+  "C1 vs C4": {
+   "difference": 0.0,
+   "sim95": [
+    0.0,
+    0.0
+   ],
+   "by_construction": true
+  },
+  "C2 vs C4": {
+   "difference": 0.0,
+   "sim95": [
+    0.0,
+    0.0
+   ],
+   "by_construction": true
+  }
+ }
+}
