@@ -1,0 +1,314 @@
+{
+ "timestamp_meaning": {
+  "first_lactate_same_stamp_as": {
+   "CRP": 0.9837209302325581,
+   "Leucocytes": 0.9837209302325581
+  },
+  "n": 860,
+  "whole_minute_share": 1.0,
+  "reading": "Lactate, CRP and leucocytes share one timestamp. That fits a sample or order time, not three result times. Not proven."
+ },
+ "rate_check_antibiotics_any": {
+  "n": 1043,
+  "events": 811,
+  "hazard_ratio": [
+   {
+    "hours_since_lactate": "0-inf",
+    "hr": 5.958417950265492,
+    "ci95": [
+     4.906933967195834,
+     7.235219529627128
+    ]
+   }
+  ]
+ },
+ "rate_check_antibiotics": {
+  "n": 1043,
+  "events": 811,
+  "hazard_ratio": [
+   {
+    "hours_since_lactate": "0-0.5",
+    "hr": 3.947145908966289,
+    "ci95": [
+     3.043720400260515,
+     5.1187227398862944
+    ]
+   },
+   {
+    "hours_since_lactate": "0.5-1",
+    "hr": 4.895086639781397,
+    "ci95": [
+     3.440243657767,
+     6.965167469131981
+    ]
+   },
+   {
+    "hours_since_lactate": "1-2",
+    "hr": 7.618675924605817,
+    "ci95": [
+     5.5010058540671745,
+     10.551565365314644
+    ]
+   },
+   {
+    "hours_since_lactate": "2-inf",
+    "hr": 10.116751364685246,
+    "ci95": [
+     7.538561521342905,
+     13.57668275109183
+    ]
+   }
+  ]
+ },
+ "placebo_fluids_any": {
+  "n": 994,
+  "events": 666,
+  "hazard_ratio": [
+   {
+    "hours_since_lactate": "0-inf",
+    "hr": 4.405380057890433,
+    "ci95": [
+     3.643903926082447,
+     5.325983848131677
+    ]
+   }
+  ]
+ },
+ "placebo_fluids": {
+  "n": 994,
+  "events": 666,
+  "hazard_ratio": [
+   {
+    "hours_since_lactate": "0-0.5",
+    "hr": 3.5132102199166275,
+    "ci95": [
+     2.757507691378079,
+     4.476015094325389
+    ]
+   },
+   {
+    "hours_since_lactate": "0.5-1",
+    "hr": 4.1850398975379015,
+    "ci95": [
+     2.875365338935387,
+     6.091246460691102
+    ]
+   },
+   {
+    "hours_since_lactate": "1-2",
+    "hr": 5.547420960607456,
+    "ci95": [
+     3.821311100410538,
+     8.053225321246625
+    ]
+   },
+   {
+    "hours_since_lactate": "2-inf",
+    "hr": 6.923178820449128,
+    "ci95": [
+     4.934814900812276,
+     9.712705733304402
+    ]
+   }
+  ]
+ },
+ "suspected_only": {
+  "antibiotics_any": {
+   "n": 841,
+   "events": 801,
+   "hazard_ratio": [
+    {
+     "hours_since_lactate": "0-inf",
+     "hr": 2.6488052524316177,
+     "ci95": [
+      2.1090515447338585,
+      3.326694069108063
+     ]
+    }
+   ]
+  },
+  "antibiotics": {
+   "n": 841,
+   "events": 801,
+   "hazard_ratio": [
+    {
+     "hours_since_lactate": "0-0.5",
+     "hr": 2.427855916000597,
+     "ci95": [
+      1.8522050108407342,
+      3.1824146432815947
+     ]
+    },
+    {
+     "hours_since_lactate": "0.5-1",
+     "hr": 2.4314189047620447,
+     "ci95": [
+      1.6629239515351586,
+      3.5550620850560706
+     ]
+    },
+    {
+     "hours_since_lactate": "1-2",
+     "hr": 3.0325336934841562,
+     "ci95": [
+      2.0745178574380967,
+      4.43296285406455
+     ]
+    },
+    {
+     "hours_since_lactate": "2-inf",
+     "hr": 3.238831721068683,
+     "ci95": [
+      2.2329166105112273,
+      4.697905361991566
+     ]
+    }
+   ]
+  },
+  "fluids_any": {
+   "n": 792,
+   "events": 658,
+   "hazard_ratio": [
+    {
+     "hours_since_lactate": "0-inf",
+     "hr": 2.429045279653955,
+     "ci95": [
+      1.9483208783874737,
+      3.028382560624463
+     ]
+    }
+   ]
+  },
+  "fluids": {
+   "n": 792,
+   "events": 658,
+   "hazard_ratio": [
+    {
+     "hours_since_lactate": "0-0.5",
+     "hr": 2.3837764425778944,
+     "ci95": [
+      1.8492605428935356,
+      3.0727904459033626
+     ]
+    },
+    {
+     "hours_since_lactate": "0.5-1",
+     "hr": 2.377609649801043,
+     "ci95": [
+      1.584769203878821,
+      3.5670983717950224
+     ]
+    },
+    {
+     "hours_since_lactate": "1-2",
+     "hr": 2.499851058629084,
+     "ci95": [
+      1.6188904610323183,
+      3.8602088688224074
+     ]
+    },
+    {
+     "hours_since_lactate": "2-inf",
+     "hr": 2.6124805144148264,
+     "ci95": [
+      1.7173301064216804,
+      3.9742239495341987
+     ]
+    }
+   ]
+  }
+ },
+ "counterexamples": {
+  "antibiotics_first": 118,
+  "lactate_first": 649,
+  "ties": 2,
+  "smd_antibiotics_first_minus_lactate_first": {
+   "InfectionSuspected": 0.023667948496107646,
+   "SIRSCriteria2OrMore": -0.027117968918494936,
+   "SIRSCritTachypnea": 0.21977170398032492,
+   "SIRSCritHeartRate": 0.04211780314079277,
+   "SIRSCritTemperature": -0.05780733130160811,
+   "SIRSCritLeucos": -0.08682727974864352,
+   "DisfuncOrg": -0.06388765649999396,
+   "Hypotensie": -0.0223610790835468,
+   "Hypoxie": -0.1448344778054153,
+   "Oligurie": 0.079653193465763,
+   "Infusion": 0.0665042988105507,
+   "DiagnosticLacticAcid": 0.13922350380243648,
+   "DiagnosticBlood": -0.11016793737590343,
+   "Age": 0.26195880729578813,
+   "lactate_value": -0.04729376843405934
+  }
+ },
+ "value_check": {
+  "n": 647,
+  "gt2": 230,
+  "le2": 417,
+  "median_lag_min_gt2": 102.57499999999999,
+  "median_lag_min_le2": 107.38333333333333,
+  "difference_min": -4.808333333333337,
+  "difference_ci95": [
+   -31.717916666666667,
+   17.209583333333335
+  ],
+  "spearman": 0.010146282366426408,
+  "spearman_p": 0.7967230502826397,
+  "by_band": [
+   {
+    "band": "0-1",
+    "n": 84,
+    "median_lag_min": 95.74166666666667
+   },
+   {
+    "band": "1-2",
+    "n": 333,
+    "median_lag_min": 111.75
+   },
+   {
+    "band": "2-4",
+    "n": 191,
+    "median_lag_min": 115.05
+   },
+   {
+    "band": "4-99",
+    "n": 39,
+    "median_lag_min": 77.93333333333332
+   }
+  ],
+  "fluids_same_check": {
+   "n": 443,
+   "median_gt2": 95.00000000000001,
+   "median_le2": 83.96666666666667
+  }
+ },
+ "where_the_time_goes_lactate_first": {
+  "n": 649,
+  "S_to_gate_median_min": 10.033333333333335,
+  "gate_to_A_median_min": 105.91666666666666,
+  "S_to_A_median_min": 119.78333333333333,
+  "gate_share_of_total_S_to_A_time": 0.10802057830305949,
+  "lactate_before_or_at_S": 122
+ },
+ "donors": {
+  "n": 83,
+  "median_min": 5.4666666666666615,
+  "mean_min": 50.45341365461849,
+  "smd_vs_lactate_first": {
+   "InfectionSuspected": -0.011882588514857984,
+   "SIRSCriteria2OrMore": -0.14730661176669202,
+   "SIRSCritTachypnea": 0.05486269665226131,
+   "SIRSCritHeartRate": 0.15791827639811076,
+   "SIRSCritTemperature": -0.3104643213672086,
+   "SIRSCritLeucos": -0.0058203889063566695,
+   "DisfuncOrg": -0.0014680659730523175,
+   "Hypotensie": -0.19814795822880724,
+   "Hypoxie": -0.02290246164258401,
+   "Oligurie": 0.10720149243996191,
+   "Infusion": -0.4131801154224228,
+   "DiagnosticLacticAcid": -0.22479976320661865,
+   "DiagnosticBlood": -0.15017592346186184,
+   "Age": -0.07269802375774596,
+   "lactate_value": -0.002455025505980018
+  }
+ }
+}

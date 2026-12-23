@@ -52,8 +52,10 @@ python e7_links.py ../runs/<p2_candidates run>/candidates.json    # synthetic st
 ```
 
 Each run writes a new folder in `runs/` with a manifest: command, commit, configuration checksums,
-event-log checksum and library versions. Commits named in the stored manifests belong to the
-development repository. Comments in some configuration files were edited for publication, so those
+event-log checksum and library versions. The runs reported in the article carry `afc8d03`
+in their folder name; they were made on that commit of this repository. In `cohort.json` of that
+set, two lists of case labels were replaced by their counts after the run. Commits named in the
+other stored manifests belong to the development repository. Comments in some configuration files were edited for publication, so those
 file checksums differ from the stored ones; the values are the same. Tables with one row per patient
 are not included; the scripts rebuild them from the event log.
 

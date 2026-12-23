@@ -1,0 +1,2258 @@
+{
+ "no assumed wait|abx_plus_30min": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 1,
+    "folds": 50,
+    "mean_distance": 0.5714322998936189,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 2,
+    "folds": 50,
+    "mean_distance": 0.5255669912056651,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 25,
+    "folds": 50,
+    "mean_distance": 0.4794346550916701,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.08958263415696752,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04450226881291985,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 10,
+    "folds": 50,
+    "mean_distance": 0.13350526970954335,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.410661013903292,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 12,
+    "folds": 50,
+    "mean_distance": -13.273909254307517,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -13.273909254307517,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 16,
+    "folds": 50,
+    "mean_distance": -11.793831082500123,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -11.793831082500123,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 35,
+    "folds": 50,
+    "mean_distance": -8.323098734456398,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -8.323098734456398,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 23,
+    "folds": 50,
+    "mean_distance": -9.65134144779587,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": -9.65134144779587,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -2.2252221608825558,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -2.2252221608825558,
+    "pass": true
+   }
+  }
+ },
+ "no assumed wait|lags_shuffled": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.1685551453698786,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.230817135535167,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 9,
+    "folds": 50,
+    "mean_distance": 0.6748121348957692,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.12054204703173116,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04448081848308839,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 1,
+    "folds": 50,
+    "mean_distance": 0.21119519286004032,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 7,
+    "folds": 50,
+    "mean_distance": 0.8159161285791591,
+    "median_floor95": 0.6293099967361849,
+    "pass": false
+   },
+   "att_1h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 21.141954326865815,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 21.141954326865815,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 9,
+    "folds": 50,
+    "mean_distance": 12.635227375730686,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 12.635227375730686,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 46.55773639028206,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 46.55773639028206,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 20.556419118924968,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 20.556419118924968,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 32,
+    "folds": 50,
+    "mean_distance": 7.915578064902981,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": 7.915578064902981,
+    "pass": false
+   }
+  }
+ },
+ "no assumed wait|model": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.2385486949027441,
+    "median_floor95": 0.3533323119189623,
+    "pass": true
+   },
+   "emd_tta_s": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.21355757025483577,
+    "median_floor95": 0.35814004202208394,
+    "pass": true
+   },
+   "emd_cycle": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.30165181817956843,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 44,
+    "folds": 50,
+    "mean_distance": 0.05876194176754356,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04249043159384892,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 46,
+    "folds": 50,
+    "mean_distance": 0.0855989831046401,
+    "median_floor95": 0.11397910214174792,
+    "pass": true
+   },
+   "emd_ttf_r": {
+    "folds_passed": 47,
+    "folds": 50,
+    "mean_distance": 0.4072269772518997,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -0.16362199075391837,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -0.16362199075391837,
+    "pass": true
+   },
+   "att_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -1.9840823701580357,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -1.9840823701580357,
+    "pass": true
+   },
+   "att_1h_S": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -0.2222579763342583,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -0.2222579763342583,
+    "pass": true
+   },
+   "att_3h_S": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -0.25170361624733634,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": -0.25170361624733634,
+    "pass": true
+   },
+   "fluid_3h_R": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -2.105747702926388,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -2.105747702926388,
+    "pass": true
+   }
+  }
+ },
+ "no assumed wait|order_reversed_in_half": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.6691847020820532,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.6613339684393044,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.30070020174250783,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.16023426171858493,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04342277300316711,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.3522911226092135,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.40109351543187716,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 24.211301334351866,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 24.211301334351866,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 22,
+    "folds": 50,
+    "mean_distance": 10.615252291535981,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 10.615252291535981,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 24.374017629103868,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 24.374017629103868,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 19,
+    "folds": 50,
+    "mean_distance": 9.686350424437869,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 9.686350424437869,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -2.039058424819643,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -2.039058424819643,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[ER Sepsis Triage -> IV Liquid]|abx_plus_30min": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 2,
+    "folds": 50,
+    "mean_distance": 0.584018918840685,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 4,
+    "folds": 50,
+    "mean_distance": 0.5381645471216049,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 24,
+    "folds": 50,
+    "mean_distance": 0.49185971878512036,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.08783668208516657,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04346393525822311,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 14,
+    "folds": 50,
+    "mean_distance": 0.13151739874188112,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.4065067000986245,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 10,
+    "folds": 50,
+    "mean_distance": -13.643493323005073,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -13.643493323005073,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 16,
+    "folds": 50,
+    "mean_distance": -12.223116719706557,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -12.223116719706557,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 33,
+    "folds": 50,
+    "mean_distance": -8.674247428036107,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -8.674247428036107,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 19,
+    "folds": 50,
+    "mean_distance": -10.12904987114002,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": -10.12904987114002,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": -1.9827708956099641,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -1.9827708956099641,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[ER Sepsis Triage -> IV Liquid]|lags_shuffled": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.0898890192339765,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.2251455580424067,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 2,
+    "folds": 50,
+    "mean_distance": 1.0520447585565953,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.15246312672517146,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04324364616841543,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.20667823447832137,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 8,
+    "folds": 50,
+    "mean_distance": 0.7864477700152398,
+    "median_floor95": 0.6293099967361849,
+    "pass": false
+   },
+   "att_1h_R": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 2.8257657968303795,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 2.8257657968303795,
+    "pass": true
+   },
+   "att_3h_R": {
+    "folds_passed": 35,
+    "folds": 50,
+    "mean_distance": 7.832799280059988,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 7.832799280059988,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 46.40515973293061,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 46.40515973293061,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 20.53422045539259,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 20.53422045539259,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 41,
+    "folds": 50,
+    "mean_distance": 6.285905575569013,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": 6.285905575569013,
+    "pass": false
+   }
+  }
+ },
+ "parallelism[ER Sepsis Triage -> IV Liquid]|model": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.24179807894120436,
+    "median_floor95": 0.3533323119189623,
+    "pass": true
+   },
+   "emd_tta_s": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.2111226405307315,
+    "median_floor95": 0.35814004202208394,
+    "pass": true
+   },
+   "emd_cycle": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.2919483525842406,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 42,
+    "folds": 50,
+    "mean_distance": 0.06240523628853777,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.0440119480087552,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 45,
+    "folds": 50,
+    "mean_distance": 0.08550326684552952,
+    "median_floor95": 0.11397910214174792,
+    "pass": true
+   },
+   "emd_ttf_r": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.390428307790798,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -0.132861490870857,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -0.132861490870857,
+    "pass": true
+   },
+   "att_3h_R": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": -2.1115153877722683,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -2.1115153877722683,
+    "pass": true
+   },
+   "att_1h_S": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -0.24925172676090232,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -0.24925172676090232,
+    "pass": true
+   },
+   "att_3h_S": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": -0.3130683021388741,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": -0.3130683021388741,
+    "pass": true
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -1.9695014290837025,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -1.9695014290837025,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[ER Sepsis Triage -> IV Liquid]|order_reversed_in_half": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.6562674351048494,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.6507400664358203,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.29477336971146917,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.1644255340952551,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04393010326332851,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.3497556477410682,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.39535620301630514,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 23.970035855130547,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 23.970035855130547,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 24,
+    "folds": 50,
+    "mean_distance": 10.279706756766885,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 10.279706756766885,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 24.019554728271792,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 24.019554728271792,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 20,
+    "folds": 50,
+    "mean_distance": 9.46306091813604,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 9.46306091813604,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -1.960778682817687,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -1.960778682817687,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[IV Antibiotics -> IV Liquid]|abx_plus_30min": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.5781743936588684,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 3,
+    "folds": 50,
+    "mean_distance": 0.5346155996838087,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 33,
+    "folds": 50,
+    "mean_distance": 0.43933182058772036,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.08986428512647913,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04454702082651697,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 13,
+    "folds": 50,
+    "mean_distance": 0.13187099958085569,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 46,
+    "folds": 50,
+    "mean_distance": 0.36562046094435025,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 10,
+    "folds": 50,
+    "mean_distance": -13.556834474787738,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -13.556834474787738,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 16,
+    "folds": 50,
+    "mean_distance": -12.037146436750586,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -12.037146436750586,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 33,
+    "folds": 50,
+    "mean_distance": -8.665745000042303,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -8.665745000042303,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 20,
+    "folds": 50,
+    "mean_distance": -9.867559617269551,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": -9.867559617269551,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -2.1022100097411336,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -2.1022100097411336,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[IV Antibiotics -> IV Liquid]|lags_shuffled": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.0727570249875884,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.301232180530575,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 32,
+    "folds": 50,
+    "mean_distance": 0.4486973002690794,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.1314185995170293,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04412212305861596,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.24853606018565536,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 14,
+    "folds": 50,
+    "mean_distance": 0.7587376540570459,
+    "median_floor95": 0.6293099967361849,
+    "pass": false
+   },
+   "att_1h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 30.3005640802764,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 30.3005640802764,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 1,
+    "folds": 50,
+    "mean_distance": 19.502718511113045,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 19.502718511113045,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 49.78742906541325,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 49.78742906541325,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 21.82634264263782,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 21.82634264263782,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 10,
+    "folds": 50,
+    "mean_distance": 11.130216905598711,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": 11.130216905598711,
+    "pass": false
+   }
+  }
+ },
+ "parallelism[IV Antibiotics -> IV Liquid]|model": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.2414151977329435,
+    "median_floor95": 0.3533323119189623,
+    "pass": true
+   },
+   "emd_tta_s": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.21155407680092866,
+    "median_floor95": 0.35814004202208394,
+    "pass": true
+   },
+   "emd_cycle": {
+    "folds_passed": 46,
+    "folds": 50,
+    "mean_distance": 0.28111124478407223,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 46,
+    "folds": 50,
+    "mean_distance": 0.05836516811588668,
+    "median_floor95": 0.07034508692043874,
+    "pass": true
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.0437053228720228,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 43,
+    "folds": 50,
+    "mean_distance": 0.08996060470695255,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 46,
+    "folds": 50,
+    "mean_distance": 0.3606287216372538,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -0.1904298333626259,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -0.1904298333626259,
+    "pass": true
+   },
+   "att_3h_R": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": -2.097829610172485,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -2.097829610172485,
+    "pass": true
+   },
+   "att_1h_S": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -0.3031548772318368,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -0.3031548772318368,
+    "pass": true
+   },
+   "att_3h_S": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": -0.3295830729129587,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": -0.3295830729129587,
+    "pass": true
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -1.7691704093565677,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -1.7691704093565677,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[IV Antibiotics -> IV Liquid]|order_reversed_in_half": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 1,
+    "folds": 50,
+    "mean_distance": 0.6629348188783339,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 1,
+    "folds": 50,
+    "mean_distance": 0.6557398988043495,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.28346286893522754,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.15898454458047667,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04279136078023581,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.35522933408421786,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 46,
+    "folds": 50,
+    "mean_distance": 0.3661550584029634,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 24.11660557914708,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 24.11660557914708,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 23,
+    "folds": 50,
+    "mean_distance": 10.429044329412315,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 10.429044329412315,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 24.107791826995157,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 24.107791826995157,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 20,
+    "folds": 50,
+    "mean_distance": 9.568948013396303,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 9.568948013396303,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -1.6185778384077536,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -1.6185778384077536,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[IV Liquid -> IV Antibiotics]|abx_plus_30min": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.7479927035606202,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.69872185788006,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 23,
+    "folds": 50,
+    "mean_distance": 0.49193528742043346,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.09091058421210932,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.043921897591890115,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 7,
+    "folds": 50,
+    "mean_distance": 0.14041431024772363,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.39275153246194816,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 8,
+    "folds": 50,
+    "mean_distance": -14.081129303404735,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -14.081129303404735,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 8,
+    "folds": 50,
+    "mean_distance": -13.064361786716065,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -13.064361786716065,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 30,
+    "folds": 50,
+    "mean_distance": -9.6545889708404,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -9.6545889708404,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 12,
+    "folds": 50,
+    "mean_distance": -11.177403902587606,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": -11.177403902587606,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": -2.0605461815263832,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -2.0605461815263832,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[IV Liquid -> IV Antibiotics]|lags_shuffled": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.232891106644918,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.2992682035868768,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.206907200907476,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.2132522707968633,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04341266112286318,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.4448033296908777,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.2122131987532796,
+    "median_floor95": 0.6293099967361849,
+    "pass": false
+   },
+   "att_1h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 22.07506594096505,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 22.07506594096505,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 23,
+    "folds": 50,
+    "mean_distance": 10.10760540830159,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 10.10760540830159,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 49.52347133847099,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 49.52347133847099,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 20.659209663584015,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 20.659209663584015,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 10,
+    "folds": 50,
+    "mean_distance": -10.225686147731134,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -10.225686147731134,
+    "pass": false
+   }
+  }
+ },
+ "parallelism[IV Liquid -> IV Antibiotics]|model": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 22,
+    "folds": 50,
+    "mean_distance": 0.374262921336851,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 35,
+    "folds": 50,
+    "mean_distance": 0.33180963993723955,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.3082920846924685,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 44,
+    "folds": 50,
+    "mean_distance": 0.06131406143477126,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.043843440894351354,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 47,
+    "folds": 50,
+    "mean_distance": 0.08068038160159714,
+    "median_floor95": 0.11397910214174792,
+    "pass": true
+   },
+   "emd_ttf_r": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.40537754066838105,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -1.126462663647828,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -1.126462663647828,
+    "pass": true
+   },
+   "att_3h_R": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": -3.3065372297701874,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -3.3065372297701874,
+    "pass": true
+   },
+   "att_1h_S": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -1.2410397387080117,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -1.2410397387080117,
+    "pass": true
+   },
+   "att_3h_S": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -1.4451073233345628,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": -1.4451073233345628,
+    "pass": true
+   },
+   "fluid_3h_R": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -2.095185307894661,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -2.095185307894661,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[IV Liquid -> IV Antibiotics]|order_reversed_in_half": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.69663259571923,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.6824766883716006,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.30519930773568504,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.1594308123649572,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.042965853453107127,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.35928976847631405,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.4026878485523311,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 23.554984713714244,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 23.554984713714244,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 24,
+    "folds": 50,
+    "mean_distance": 9.544438315247591,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 9.544438315247591,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 23.586066239818948,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 23.586066239818948,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 22,
+    "folds": 50,
+    "mean_distance": 8.767123896374416,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 8.767123896374416,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -2.03765658501292,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -2.03765658501292,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[LacticAcid -> IV Antibiotics]|abx_plus_30min": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.5862712077835445,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 2,
+    "folds": 50,
+    "mean_distance": 0.5414873659957528,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 25,
+    "folds": 50,
+    "mean_distance": 0.4805503519728518,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 2,
+    "folds": 50,
+    "mean_distance": 0.0824154029271744,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04296186470052771,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 5,
+    "folds": 50,
+    "mean_distance": 0.14047414499915162,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.3965553326639247,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 6,
+    "folds": 50,
+    "mean_distance": -15.24212936955452,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -15.24212936955452,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 16,
+    "folds": 50,
+    "mean_distance": -11.870826214835045,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -11.870826214835045,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 27,
+    "folds": 50,
+    "mean_distance": -10.36648688325136,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -10.36648688325136,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 27,
+    "folds": 50,
+    "mean_distance": -8.944338182060978,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": -8.944338182060978,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -1.9502056956686962,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -1.9502056956686962,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[LacticAcid -> IV Antibiotics]|lags_shuffled": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.9042100703622786,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 16,
+    "folds": 50,
+    "mean_distance": 0.39939129210072744,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.5626414687388381,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.19512113555616875,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.044223335374195934,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.42126896383866813,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 4,
+    "folds": 50,
+    "mean_distance": 1.5637939613914438,
+    "median_floor95": 0.6293099967361849,
+    "pass": false
+   },
+   "att_1h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -3.000602750123512,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -3.000602750123512,
+    "pass": true
+   },
+   "att_3h_R": {
+    "folds_passed": 44,
+    "folds": 50,
+    "mean_distance": -3.714888351500392,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -3.714888351500392,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 28,
+    "folds": 50,
+    "mean_distance": 10.747957254640667,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 10.747957254640667,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 33,
+    "folds": 50,
+    "mean_distance": 6.570716755544488,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 6.570716755544488,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 9,
+    "folds": 50,
+    "mean_distance": -19.324497176905655,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -19.324497176905655,
+    "pass": false
+   }
+  }
+ },
+ "parallelism[LacticAcid -> IV Antibiotics]|model": {
+  "passed": true,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.23691831222087104,
+    "median_floor95": 0.3533323119189623,
+    "pass": true
+   },
+   "emd_tta_s": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.2153221918499821,
+    "median_floor95": 0.35814004202208394,
+    "pass": true
+   },
+   "emd_cycle": {
+    "folds_passed": 47,
+    "folds": 50,
+    "mean_distance": 0.3014482805005775,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.05733958252012836,
+    "median_floor95": 0.07034508692043874,
+    "pass": true
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04390255615341672,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.07441300811113853,
+    "median_floor95": 0.11397910214174792,
+    "pass": true
+   },
+   "emd_ttf_r": {
+    "folds_passed": 47,
+    "folds": 50,
+    "mean_distance": 0.3972554814395899,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -0.8953982968905269,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -0.8953982968905269,
+    "pass": true
+   },
+   "att_3h_R": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -1.7145639908625925,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -1.7145639908625925,
+    "pass": true
+   },
+   "att_1h_S": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -0.38289588507578015,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -0.38289588507578015,
+    "pass": true
+   },
+   "att_3h_S": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.1284877736582358,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 0.1284877736582358,
+    "pass": true
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -1.9196680583037866,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -1.9196680583037866,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[LacticAcid -> IV Antibiotics]|order_reversed_in_half": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.6810834155746073,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.6799483889968536,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.29842585921422454,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.1603864405824629,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.043528992019039404,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.3497863726787406,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.3912112811159259,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 24.9465517415077,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 24.9465517415077,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 21,
+    "folds": 50,
+    "mean_distance": 11.004559116727421,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 11.004559116727421,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 25.266393779392885,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 25.266393779392885,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 17,
+    "folds": 50,
+    "mean_distance": 10.065062434619339,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 10.065062434619339,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -2.220493688776175,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -2.220493688776175,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[LacticAcid -> IV Liquid]|abx_plus_30min": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 2,
+    "folds": 50,
+    "mean_distance": 0.5718688385410035,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 5,
+    "folds": 50,
+    "mean_distance": 0.5287153322964099,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 27,
+    "folds": 50,
+    "mean_distance": 0.476968591452451,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 2,
+    "folds": 50,
+    "mean_distance": 0.08066645012866422,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04418718888993272,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 8,
+    "folds": 50,
+    "mean_distance": 0.13688454513263837,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.39568544491425534,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 9,
+    "folds": 50,
+    "mean_distance": -14.661544466923038,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -14.661544466923038,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 15,
+    "folds": 50,
+    "mean_distance": -11.729036939458606,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -11.729036939458606,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 30,
+    "folds": 50,
+    "mean_distance": -9.32821822037528,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -9.32821822037528,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 26,
+    "folds": 50,
+    "mean_distance": -9.087986430696661,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": -9.087986430696661,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": -1.9724059150303517,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -1.9724059150303517,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[LacticAcid -> IV Liquid]|lags_shuffled": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.1361693527466579,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.9377960241288202,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 1,
+    "folds": 50,
+    "mean_distance": 0.8331805119604327,
+    "median_floor95": 0.476144675925926,
+    "pass": false
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.2039328257357355,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04329243790216601,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.48294827431196324,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 1.1539966626189462,
+    "median_floor95": 0.6293099967361849,
+    "pass": false
+   },
+   "att_1h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 28.317313266598493,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 28.317313266598493,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 10,
+    "folds": 50,
+    "mean_distance": 12.65380624255801,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 12.65380624255801,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 34.6260953666118,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 34.6260953666118,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 5,
+    "folds": 50,
+    "mean_distance": 13.540402154524754,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 13.540402154524754,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": -15.875672357589654,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -15.875672357589654,
+    "pass": false
+   }
+  }
+ },
+ "parallelism[LacticAcid -> IV Liquid]|model": {
+  "passed": true,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.23294143145785035,
+    "median_floor95": 0.3533323119189623,
+    "pass": true
+   },
+   "emd_tta_s": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.20866283764042923,
+    "median_floor95": 0.35814004202208394,
+    "pass": true
+   },
+   "emd_cycle": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.2985072086568747,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.055114948932202,
+    "median_floor95": 0.07034508692043874,
+    "pass": true
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.044107755709826064,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.07437077291713258,
+    "median_floor95": 0.11397910214174792,
+    "pass": true
+   },
+   "emd_ttf_r": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.3983713710511829,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -0.193715092164077,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": -0.193715092164077,
+    "pass": true
+   },
+   "att_3h_R": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": -1.9347642328156018,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": -1.9347642328156018,
+    "pass": true
+   },
+   "att_1h_S": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": -0.0798566775258564,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": -0.0798566775258564,
+    "pass": true
+   },
+   "att_3h_S": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.12472204862177332,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 0.12472204862177332,
+    "pass": true
+   },
+   "fluid_3h_R": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": -2.1068144835029043,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -2.1068144835029043,
+    "pass": true
+   }
+  }
+ },
+ "parallelism[LacticAcid -> IV Liquid]|order_reversed_in_half": {
+  "passed": false,
+  "metrics": {
+   "emd_tta_r": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.6766995090551629,
+    "median_floor95": 0.3533323119189623,
+    "pass": false
+   },
+   "emd_tta_s": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.6727593210779874,
+    "median_floor95": 0.35814004202208394,
+    "pass": false
+   },
+   "emd_cycle": {
+    "folds_passed": 48,
+    "folds": 50,
+    "mean_distance": 0.3013499176766596,
+    "median_floor95": 0.476144675925926,
+    "pass": true
+   },
+   "control_flow_tv": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.15940844496880813,
+    "median_floor95": 0.07034508692043874,
+    "pass": false
+   },
+   "occurrence_max": {
+    "folds_passed": 50,
+    "folds": 50,
+    "mean_distance": 0.04416563003804211,
+    "median_floor95": 0.09523809523809523,
+    "pass": true
+   },
+   "precedence_max": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 0.34910191958165826,
+    "median_floor95": 0.11397910214174792,
+    "pass": false
+   },
+   "emd_ttf_r": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": 0.3972687497990845,
+    "median_floor95": 0.6293099967361849,
+    "pass": true
+   },
+   "att_1h_R": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 24.766963038072568,
+    "median_floor95": 10.206699470997725,
+    "pooled_error_points": 24.766963038072568,
+    "pass": false
+   },
+   "att_3h_R": {
+    "folds_passed": 22,
+    "folds": 50,
+    "mean_distance": 10.613833968793886,
+    "median_floor95": 9.400412315813895,
+    "pooled_error_points": 10.613833968793886,
+    "pass": false
+   },
+   "att_1h_S": {
+    "folds_passed": 0,
+    "folds": 50,
+    "mean_distance": 24.963780971699858,
+    "median_floor95": 10.466333620346791,
+    "pooled_error_points": 24.963780971699858,
+    "pass": false
+   },
+   "att_3h_S": {
+    "folds_passed": 18,
+    "folds": 50,
+    "mean_distance": 9.896913134129749,
+    "median_floor95": 8.814336495500816,
+    "pooled_error_points": 9.896913134129749,
+    "pass": false
+   },
+   "fluid_3h_R": {
+    "folds_passed": 49,
+    "folds": 50,
+    "mean_distance": -2.074540543075467,
+    "median_floor95": 9.167784946137767,
+    "pooled_error_points": -2.074540543075467,
+    "pass": true
+   }
+  }
+ }
+}
