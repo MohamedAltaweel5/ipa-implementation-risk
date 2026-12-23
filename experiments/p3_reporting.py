@@ -65,6 +65,10 @@ if __name__ == "__main__":
         rows.append({"policy": pol, "cohort": m["cohort"], "earlier_over_1min": m["earlier"], "later_over_1min": m["later"], "within_1min": m["cohort"] - m["earlier"] - m["later"],
                      "exactly_unchanged_rep0": sum(abs(v) < 1e-6 for v in dt.values()), "into_1h": m["entered"], "out_of_1h": m["left"],
                      "lactate_at_or_before_sepsis_triage": len(nb), "of_these_earlier_rep0": sum(dt[c] < -1 for c in nb), "of_these_later_rep0": sum(dt[c] > 1 for c in nb)})
+        if pol == "TP0":     # deterministic: order after the release, and how much of the time to antibiotics it removes
+            q = [(P[i], b, n) for i, b, n in zip(idx, b0, new) if in_sequence(P[i], "L", "A", c2.min_gap_minutes)]; late = [(60 * (b - n), 60 * b) for _, b, n in q if b > 1]
+            save(d, "c2_order_and_share.json", {"in_sequence": len(q), "antibiotics_before_recorded_lactate": sum(n < p.first("L") - 1e-9 for p, _, n in q),
+                 "late_in_sequence": len(late), "median_minutes_removed": float(np.median([x for x, _ in late])), "median_minutes_registration_to_antibiotics": float(np.median([y for _, y in late]))})
     pd.DataFrame(rows).to_csv(d / "c2_patients.csv", index=False); print(pd.DataFrame(rows).T.to_string())
 
     # 2 ---- the three diagnostic candidates
