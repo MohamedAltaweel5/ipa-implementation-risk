@@ -1,4 +1,4 @@
-# Simulation-validated process redesign with Intelligent Process Automation
+# An Approach to Minimize Implementation Risks of New Business Processes Using Intelligent Process Automation
 
 Code and results for the article:
 
