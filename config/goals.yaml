@@ -9,8 +9,8 @@
 # PROVENANCE - READ THIS FIRST.
 # These weights were derived by the researcher from the priorities expressed in the
 # published guideline (SSC 2021, ref [28]); they were NOT elicited from clinicians or
-# hospital management. No interviews were conducted, consistent with the study's ethics
-# position. In deployment the framework specifies that the domain expert supplies these
+# hospital management. The weighted score has been withdrawn from the article: the weights
+# have no published source and affect no result. In deployment the framework specifies that the domain expert supplies these
 # weights through the Phase I interface. Their researcher-derivation is a limitation of
 # the DEMONSTRATION, not of the framework. Stated in the article limitations.
 #

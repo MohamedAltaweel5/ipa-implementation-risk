@@ -10,12 +10,15 @@ pathway:
 
 - **Phase I** — process discovery (Inductive Miner, PM4Py) and delay localisation;
 - **Phase II** — deviation detection against the Surviving Sepsis Campaign 2021 guideline, candidate
-  generation from the Reijers & Limam Mansar redesign heuristics, rule filtering and goal-based scoring;
+  generation from the Reijers & Limam Mansar redesign heuristics, rule filtering and ex-ante reach (the weighted score is still computed but has been withdrawn from
+  the article);
 - **Phase III** — a patient-level, resource-independent, event-driven structural simulation of the
   available changes, with and without the assumption that one step waited for another.
 
-All Phase III outputs are modelled timing changes, not empirically confirmed. No clinician reviewed
-the rules, the benchmark mapping or the candidates.
+All Phase III outputs are modelled timing changes, not empirically confirmed. The rules and the
+benchmark mapping were written by the authors. After the analysis was complete, two clinicians
+independently reviewed the rules, the mapping, ten proposed changes and the results; no rule or
+result was changed because of their review (article, Sections 2.9 and 3.9).
 
 ## Two versions of the analysis
 

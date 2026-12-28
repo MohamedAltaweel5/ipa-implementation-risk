@@ -13,8 +13,10 @@
 #   - shock absent, sepsis probable/confirmed -> antibiotics <= 1 h (Strong)
 #   - shock absent, sepsis only *possible*    -> assess, then <= 3 h (Weak)
 # Per spec 7.3 we apply the 1-hour target UNIFORMLY (declared simplification);
-# this OVERSTATES deviation for the possible-sepsis-without-shock subgroup, so the
-# reported compliance is a LOWER BOUND. See `cohort_note` below.
+# this can overstate deviation for the possible-sepsis-without-shock subgroup. The earlier
+# statement that the reported compliance is a lower bound (also in `cohort_note` below, kept
+# as stored) has been withdrawn in the article: the error can go in either direction when
+# eligibility and recognition time are unknown.
 
 meta:
   standard: "Surviving Sepsis Campaign 2021"

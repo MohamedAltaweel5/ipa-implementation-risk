@@ -3,7 +3,7 @@
 # Grades
 #   S  structural: needed to represent a case at all
 #   R  rule: taken from config/clinical_rules.yaml; the reading of the guideline is the
-#      researcher's and has not been reviewed by a clinician
+#      researcher's; two clinicians reviewed the order rules after the analysis (article, 3.9)
 #   O  observed regularity: frequent order in the log, no causal claim
 #   H  gating hypothesis: ASSUMES the successor waited for the predecessor
 #

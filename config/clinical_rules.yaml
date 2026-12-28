@@ -4,8 +4,8 @@
 # These rules were derived by the researcher from the published guideline
 # (Evans et al., SSC 2021, DOI 10.1007/s00134-021-06506-y; spec ref [28]) and from
 # the care sequence it describes. They were NOT elicited from practising clinicians:
-# no clinician interviews were conducted, consistent with the ethics position of the
-# study (no human subjects, no patient or staff contact).
+# no clinician took part in writing them. Two clinicians reviewed them after the analysis
+# was complete (article, Sections 2.9 and 3.9); no rule was changed because of the review.
 #
 # In deployment the framework specifies that these rules are supplied by the domain
 # expert through the Phase I human-interpretable view. Their researcher-derivation
